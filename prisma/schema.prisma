@@ -1,0 +1,500 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model Admin {
+  id           String        @id @default(cuid())
+  name         String        @db.VarChar(120)
+  email        String        @unique
+  passwordHash String        @db.VarChar(255)
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  role         AdminRole     @default(SUPER_ADMIN)
+  session      AdminSession?
+
+  @@index([role])
+}
+
+model AdminSession {
+  id        String   @id @default(cuid())
+  adminId   String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  admin     Admin    @relation(fields: [adminId], references: [id], onDelete: Cascade)
+
+  @@index([expiresAt])
+}
+
+model BlogPost {
+  id                    String   @id @default(cuid())
+  slug                  String   @unique
+  title                 String   @db.VarChar(180)
+  excerpt               String   @db.Text
+  content               String   @db.LongText
+  featuredImageUrl      String   @db.VarChar(512)
+  featuredImageFileName String   @db.VarChar(255)
+  publishedAt           DateTime @default(now())
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+  featuredImageId       String?
+  featuredImage         Image?   @relation("BlogFeaturedImage", fields: [featuredImageId], references: [id])
+
+  @@index([publishedAt, createdAt])
+  @@index([featuredImageId])
+}
+
+model Car {
+  id               String              @id @default(cuid())
+  slug             String              @unique
+  name             String              @db.VarChar(160)
+  brand            String              @db.VarChar(120)
+  year             Int?
+  featured         Boolean             @default(false)
+  pricePerDay      Int
+  oldPricePerDay   Int?
+  pricePerWeek     Int?
+  oldPricePerWeek  Int?
+  pricePerMonth    Int?
+  oldPricePerMonth Int?
+  description      String              @db.Text
+  createdAt        DateTime            @default(now())
+  updatedAt        DateTime            @updatedAt
+  isListed         Boolean             @default(true)
+  cityId           String
+  city             LocationCity        @relation(fields: [cityId], references: [id])
+  filterOptions    CarFilterOption[]
+  images           CarImage[]
+  includes         CarInclude?
+  specification    CarSpecification?
+  checkoutSessions CheckoutSession[]
+  excludedCoupons  CouponExcludedCar[]
+
+  @@index([brand])
+  @@index([cityId])
+  @@index([pricePerDay])
+  @@index([isListed, updatedAt])
+  @@index([isListed, pricePerDay])
+  @@index([featured, updatedAt])
+  @@index([cityId, isListed, updatedAt])
+}
+
+model CarImage {
+  id        String   @id @default(cuid())
+  carId     String
+  url       String   @db.VarChar(512)
+  fileName  String   @db.VarChar(255)
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+  imageId   String?
+  car       Car      @relation(fields: [carId], references: [id], onDelete: Cascade)
+  image     Image?   @relation(fields: [imageId], references: [id])
+
+  @@index([carId, sortOrder])
+  @@index([imageId])
+}
+
+model CarSpecification {
+  id               String  @id @default(cuid())
+  carId            String  @unique
+  unlimitedMileage Boolean @default(false)
+  type             String  @db.VarChar(80)
+  mileage          String  @db.VarChar(80)
+  engineSize       String  @db.VarChar(80)
+  fuelType         String? @db.VarChar(80)
+  bluetooth        Boolean @default(false)
+  cruiseControl    Boolean @default(false)
+  aux              Boolean @default(false)
+  usb              Boolean @default(false)
+  seatingCapacity  Int
+  luggage          Int
+  navigation       Boolean @default(false)
+  sunRoof          Boolean @default(false)
+  reverseCamera    Boolean @default(false)
+  parkingSensor    String  @db.VarChar(80)
+  car              Car     @relation(fields: [carId], references: [id], onDelete: Cascade)
+
+  @@index([type])
+}
+
+model CarInclude {
+  id                 String  @id @default(cuid())
+  carId              String  @unique
+  securityAmount     String  @db.VarChar(120)
+  deliveryCharges    String  @db.VarChar(120)
+  freeCancellation   Boolean @default(true)
+  freeDelivery30Days Boolean @default(false)
+  support24x7        Boolean @default(false)
+  paymentType        String  @db.VarChar(120)
+  car                Car     @relation(fields: [carId], references: [id], onDelete: Cascade)
+}
+
+model FilterCategory {
+  id        String             @id @default(cuid())
+  name      String             @unique @db.VarChar(120)
+  slug      String             @unique @db.VarChar(120)
+  sortOrder Int                @default(0)
+  createdAt DateTime           @default(now())
+  updatedAt DateTime           @updatedAt
+  kind      FilterCategoryKind @default(GENERIC)
+  isSystem  Boolean            @default(false)
+  options   FilterOption[]
+
+  @@index([kind, sortOrder])
+}
+
+model LocationState {
+  id        String         @id @default(cuid())
+  name      String         @unique @db.VarChar(120)
+  slug      String         @unique @db.VarChar(120)
+  createdAt DateTime       @default(now())
+  updatedAt DateTime       @updatedAt
+  cities    LocationCity[]
+}
+
+model LocationCity {
+  id        String        @id @default(cuid())
+  stateId   String
+  name      String        @db.VarChar(120)
+  slug      String        @db.VarChar(120)
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+  cars      Car[]
+  state     LocationState @relation(fields: [stateId], references: [id])
+
+  @@unique([stateId, name])
+  @@unique([stateId, slug])
+  @@index([stateId, name])
+}
+
+model FilterOption {
+  id           String            @id @default(cuid())
+  name         String            @db.VarChar(120)
+  slug         String            @db.VarChar(120)
+  categoryId   String
+  sortOrder    Int               @default(0)
+  createdAt    DateTime          @default(now())
+  updatedAt    DateTime          @updatedAt
+  logoUrl      String?           @db.VarChar(512)
+  logoFileName String?           @db.VarChar(255)
+  logoImageId  String?
+  cars         CarFilterOption[]
+  category     FilterCategory    @relation(fields: [categoryId], references: [id])
+  logoImage    Image?            @relation("BrandLogoImage", fields: [logoImageId], references: [id])
+
+  @@unique([categoryId, slug])
+  @@unique([categoryId, name])
+  @@index([categoryId, sortOrder])
+  @@index([categoryId, sortOrder, name])
+  @@index([logoImageId])
+}
+
+model CarFilterOption {
+  carId      String
+  optionId   String
+  assignedAt DateTime     @default(now())
+  car        Car          @relation(fields: [carId], references: [id], onDelete: Cascade)
+  option     FilterOption @relation(fields: [optionId], references: [id])
+
+  @@id([carId, optionId])
+  @@index([optionId])
+}
+
+model Image {
+  id           String         @id @default(cuid())
+  url          String         @unique @db.VarChar(512)
+  fileName     String         @unique @db.VarChar(255)
+  mimeType     String         @db.VarChar(80)
+  size         Int            @default(0)
+  altText      String?        @db.VarChar(255)
+  kind         ImageKind      @default(LIBRARY)
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+  blogPosts    BlogPost[]     @relation("BlogFeaturedImage")
+  carImages    CarImage[]
+  brandOptions FilterOption[] @relation("BrandLogoImage")
+  heroSettings SiteSetting[]  @relation("SiteHeroImage")
+
+  @@index([createdAt])
+  @@index([kind, createdAt])
+}
+
+model SiteSetting {
+  key               String   @id @db.VarChar(120)
+  heroImageId       String?
+  heroImageUrl      String?  @db.VarChar(512)
+  heroImageFileName String?  @db.VarChar(255)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  heroHeading       String?  @db.VarChar(180)
+  heroSubheading    String?  @db.VarChar(220)
+  heroImage         Image?   @relation("SiteHeroImage", fields: [heroImageId], references: [id])
+
+  @@index([heroImageId])
+}
+
+model OptionalExtra {
+  id          String                   @id @default(cuid())
+  slug        String                   @unique @db.VarChar(120)
+  name        String                   @db.VarChar(120)
+  description String?                  @db.VarChar(255)
+  priceCents  Int
+  pricingType OptionalExtraPricingType
+  isActive    Boolean                  @default(true)
+  sortOrder   Int                      @default(0)
+  createdAt   DateTime                 @default(now())
+  updatedAt   DateTime                 @updatedAt
+
+  @@index([isActive, sortOrder])
+  @@index([pricingType])
+}
+
+model Coupon {
+  id                       String              @id @default(cuid())
+  code                     String              @unique @db.VarChar(32)
+  discountType             CouponDiscountType
+  percentageOffBasisPoints Int?
+  fixedAmountCents         Int?
+  usageLimit               Int?
+  remainingUses            Int?
+  redeemedUses             Int                 @default(0)
+  minimumRentalDays        Int?
+  startsOn                 String?             @db.Char(10)
+  expiresOn                String?             @db.Char(10)
+  isActive                 Boolean             @default(true)
+  archivedAt               DateTime?
+  createdAt                DateTime            @default(now())
+  updatedAt                DateTime            @updatedAt
+  excludedCars             CouponExcludedCar[]
+  redemptions              CouponRedemption[]
+  checkoutSessions         CheckoutSession[]
+
+  @@index([isActive, startsOn, expiresOn])
+  @@index([archivedAt, createdAt])
+}
+
+model CouponExcludedCar {
+  couponId String
+  carId    String
+  coupon   Coupon @relation(fields: [couponId], references: [id], onDelete: Cascade)
+  car      Car    @relation(fields: [carId], references: [id], onDelete: Cascade)
+
+  @@id([couponId, carId])
+  @@index([carId])
+}
+
+model CouponRedemption {
+  id                String                 @id @default(cuid())
+  couponId          String
+  checkoutSessionId String                 @unique
+  status            CouponRedemptionStatus @default(RESERVED)
+  discountCents     Int
+  reservedAt        DateTime               @default(now())
+  expiresAt         DateTime
+  redeemedAt        DateTime?
+  releasedAt        DateTime?
+  coupon            Coupon                 @relation(fields: [couponId], references: [id], onDelete: Restrict)
+  checkoutSession   CheckoutSession        @relation(fields: [checkoutSessionId], references: [id], onDelete: Cascade)
+
+  @@index([couponId, status])
+  @@index([status, expiresAt])
+}
+
+model CheckoutSession {
+  id                                String                   @id @default(cuid())
+  publicId                          String                   @unique @db.VarChar(80)
+  accessToken                       String?                  @unique @db.VarChar(80)
+  carId                             String
+  status                            CheckoutSessionStatus    @default(PENDING)
+  confirmationNumber                String                   @unique @db.VarChar(40)
+  currency                          String                   @default("AUD") @db.Char(3)
+  pickupDate                        String                   @db.Char(10)
+  pickupTime                        String                   @db.Char(5)
+  returnDate                        String                   @db.Char(10)
+  returnTime                        String                   @db.Char(5)
+  pickupLocation                    String                   @db.VarChar(160)
+  returnLocation                    String?                  @db.VarChar(160)
+  sameReturnLocation                Boolean                  @default(true)
+  coverageOption                    CheckoutCoverageOption
+  paymentOption                     CheckoutPaymentOption
+  rentalDays                        Int
+  dailyRateCents                    Int
+  baseRentalSubtotalCents           Int
+  discountedBaseRentalSubtotalCents Int                      @default(0)
+  couponId                          String?
+  couponCode                        String?                  @db.VarChar(32)
+  couponDiscountCents               Int                      @default(0)
+  extrasTotalCents                  Int
+  coverageTotalCents                Int
+  subtotalExGstCents                Int                      @default(0)
+  gstRatePercent                    Int                      @default(10)
+  gstCents                          Int                      @default(0)
+  totalIncGstCents                  Int                      @default(0)
+  grandTotalCents                   Int
+  amountDueNowCents                 Int
+  remainingBalanceCents             Int
+  pricingInput                      Json
+  quoteSnapshot                     Json
+  customerDetails                   Json
+  paymentProvider                   PaymentProvider?
+  paymentEnvironment                PaymentEnvironment?
+  paymentIdempotencyKey             String?                  @db.VarChar(192)
+  providerCheckoutId                String?                  @db.VarChar(191)
+  providerCheckoutUrl               String?                  @db.VarChar(512)
+  providerPaymentId                 String?                  @db.VarChar(191)
+  providerPaymentStatus             String?                  @db.VarChar(40)
+  paymentStartedAt                  DateTime?
+  paidReservationKey                String?                  @unique @db.VarChar(191)
+  paidAt                            DateTime?
+  confirmationEmailStatus           ConfirmationEmailStatus?
+  confirmationEmailSentAt           DateTime?
+  confirmationEmailRecipient        String?                  @db.VarChar(254)
+  confirmationEmailMessageId        String?                  @db.VarChar(191)
+  confirmationEmailError            String?                  @db.VarChar(512)
+  confirmationEmailLastAttemptAt    DateTime?
+  ownerEmailStatus                  ConfirmationEmailStatus?
+  ownerEmailSentAt                  DateTime?
+  ownerEmailRecipient               String?                  @db.VarChar(254)
+  ownerEmailMessageId               String?                  @db.VarChar(191)
+  ownerEmailError                   String?                  @db.VarChar(512)
+  ownerEmailLastAttemptAt           DateTime?
+  expiresAt                         DateTime
+  createdAt                         DateTime                 @default(now())
+  updatedAt                         DateTime                 @updatedAt
+  car                               Car                      @relation(fields: [carId], references: [id], onDelete: Restrict)
+  coupon                            Coupon?                  @relation(fields: [couponId], references: [id], onDelete: Restrict)
+  couponRedemption                  CouponRedemption?
+  paymentWebhookEvents              PaymentWebhookEvent[]
+
+  @@index([carId, createdAt])
+  @@index([status, expiresAt])
+  @@index([expiresAt])
+  @@index([confirmationNumber])
+  @@index([couponId, createdAt])
+  @@index([paymentProvider, status, createdAt])
+  @@unique([paymentProvider, paymentIdempotencyKey])
+  @@unique([paymentProvider, providerCheckoutId])
+  @@unique([paymentProvider, providerPaymentId])
+  @@index([confirmationEmailStatus])
+  @@index([ownerEmailStatus])
+}
+
+model PaymentWebhookEvent {
+  id                 String                    @id @default(cuid())
+  provider           PaymentProvider
+  environment        PaymentEnvironment?
+  eventId            String                    @db.VarChar(191)
+  type               String                    @db.VarChar(120)
+  status             PaymentWebhookEventStatus @default(PROCESSING)
+  providerCheckoutId String?                   @db.VarChar(191)
+  providerPaymentId  String?                   @db.VarChar(191)
+  checkoutSessionId  String?
+  error              String?                   @db.VarChar(512)
+  attempts           Int                       @default(1)
+  receivedAt         DateTime                  @default(now())
+  processedAt        DateTime?
+  createdAt          DateTime                  @default(now())
+  updatedAt          DateTime                  @updatedAt
+  checkoutSession    CheckoutSession?          @relation(fields: [checkoutSessionId], references: [id], onDelete: SetNull)
+
+  @@unique([provider, eventId])
+  @@index([provider, status, createdAt])
+  @@index([providerCheckoutId])
+  @@index([providerPaymentId])
+  @@index([checkoutSessionId])
+}
+
+model PublicRateLimit {
+  id           String    @id @default(cuid())
+  scope        String    @db.VarChar(80)
+  keyHash      String    @db.Char(64)
+  count        Int       @default(0)
+  resetAt      DateTime
+  blockedUntil DateTime?
+  violations   Int       @default(0)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@unique([scope, keyHash])
+  @@index([scope, resetAt])
+  @@index([blockedUntil])
+}
+
+enum AdminRole {
+  SUPER_ADMIN
+  CONTENT_MANAGER
+  INVENTORY_MANAGER
+  VIEWER
+}
+
+enum FilterCategoryKind {
+  BRAND
+  GENERIC
+}
+
+enum ImageKind {
+  LIBRARY
+  LEGACY_CAR
+  LEGACY_BLOG
+  LEGACY_BRAND
+}
+
+enum OptionalExtraPricingType {
+  PER_DAY
+  ONE_TIME
+}
+
+enum CheckoutSessionStatus {
+  PENDING
+  PAYMENT_STARTED
+  PAID
+  EXPIRED
+  CANCELLED
+}
+
+enum CheckoutCoverageOption {
+  STANDARD_EXCESS
+  EXCESS_REDUCTION
+}
+
+enum CheckoutPaymentOption {
+  FULL
+  DEPOSIT_15
+  DEPOSIT_25
+}
+
+enum CouponDiscountType {
+  PERCENTAGE
+  FIXED_AMOUNT
+}
+
+enum CouponRedemptionStatus {
+  RESERVED
+  REDEEMED
+  RELEASED
+}
+
+enum PaymentProvider {
+  STRIPE
+}
+
+enum PaymentEnvironment {
+  TEST
+  LIVE
+}
+
+enum PaymentWebhookEventStatus {
+  PROCESSING
+  PROCESSED
+  FAILED
+}
+
+enum ConfirmationEmailStatus {
+  SENDING
+  SENT
+  FAILED
+}

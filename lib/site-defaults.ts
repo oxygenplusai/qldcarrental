@@ -1,0 +1,8 @@
+export const DEFAULT_HERO_IMAGE = "/banner-hero.jpg"
+export const DEFAULT_HERO_IMAGE_JPEG_1X = "/banner-hero.jpg"
+export const DEFAULT_HERO_IMAGE_JPEG_2X = "/banner-hero@2x.jpg"
+export const DEFAULT_HERO_IMAGE_WEBP_1X = "/banner-hero.webp"
+export const DEFAULT_HERO_IMAGE_WEBP_2X = "/banner-hero@2x.webp"
+export const LEGACY_DEFAULT_HERO_IMAGE = "/banner.jpeg"
+export const DEFAULT_HOMEPAGE_HERO_HEADING = "Car Hire Gold Coast,\nBrisbane & Queensland"
+export const DEFAULT_HOMEPAGE_HERO_SUBHEADING = "Local service. Transparent pricing. No hidden"

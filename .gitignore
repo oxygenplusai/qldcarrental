@@ -1,0 +1,27 @@
+# Environment variables
+.env
+.env.*
+.impeccable
+
+# Common ignores
+node_modules
+.next/
+out/
+dist/
+build/
+.turbo/
+.cache/
+tsconfig.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+*.err.log
+.DS_Store
+laragon-mysql-3307.log
+laragon-mysql-3307.err.log
+next-dev.log
+next-dev.err.log
+
+/lib/generated/prisma

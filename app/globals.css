@@ -1,0 +1,312 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'react-phone-number-input/style.css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.145 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: #9E0508;
+  --accent-foreground: oklch(0.145 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --radius: 0.625rem;
+
+  /* Custom car rental theme colors */
+  --car-yellow: #9E0508;
+  --car-red: #7F0306;
+  --car-dark: #3D0506;
+  --car-darker: #210203;
+  --car-gold: #C4080C;
+}
+
+@theme inline {
+  --font-sans: Arial, Helvetica, system-ui, sans-serif;
+  --font-mono: 'Courier New', Consolas, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Custom colors for car rental theme */
+  --color-car-yellow: var(--car-yellow);
+  --color-car-red: var(--car-red);
+  --color-car-dark: var(--car-dark);
+  --color-car-darker: var(--car-darker);
+  --color-car-gold: var(--car-gold);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    max-width: 100vw;
+    overflow-x: clip;
+  }
+  
+  /* Smooth scrolling */
+  html {
+    max-width: 100%;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .container {
+    width: 100%;
+    max-width: 1240px;
+  }
+
+  @media (min-width: 1536px) {
+    .container {
+      max-width: 1320px;
+    }
+  }
+
+  /* Premium animations */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+  
+  .animate-fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+  
+  .animate-slide-in-right {
+    animation: slideInRight 0.5s ease-out forwards;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.4s ease-out forwards;
+  }
+  
+  .animate-shimmer {
+    animation: shimmer 2s infinite linear;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    background-size: 200% 100%;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 3s infinite;
+  }
+
+  /* Stagger animation delays */
+  .stagger-1 { animation-delay: 0.1s; }
+  .stagger-2 { animation-delay: 0.2s; }
+  .stagger-3 { animation-delay: 0.3s; }
+  .stagger-4 { animation-delay: 0.4s; }
+  
+  /* Premium hover effects */
+  .hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -8px rgba(0,0,0,0.15);
+  }
+  
+  .hover-glow {
+    transition: box-shadow 0.3s ease;
+  }
+  .hover-glow:hover {
+    box-shadow: 0 0 20px color-mix(in oklch, var(--car-yellow) 35%, transparent);
+  }
+  
+  /* Scroll-triggered animations */
+  [data-scroll-animate] {
+    opacity: 0;
+    animation: none;
+  }
+  
+  .animate-in-view {
+    animation: fadeInUp 0.7s ease-out forwards !important;
+  }
+  
+  .animate-in-view.stagger-1 { animation-delay: 0.1s !important; }
+  .animate-in-view.stagger-2 { animation-delay: 0.2s !important; }
+  .animate-in-view.stagger-3 { animation-delay: 0.3s !important; }
+  .animate-in-view.stagger-4 { animation-delay: 0.4s !important; }
+  .animate-in-view.stagger-5 { animation-delay: 0.5s !important; }
+  
+  /* Gradient text */
+  .text-gradient {
+    background: linear-gradient(135deg, var(--car-yellow) 0%, var(--car-gold) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* Premium card styles */
+  .card-premium {
+    @apply bg-white rounded-lg border border-car-yellow/15;
+    box-shadow: 0 12px 30px -22px color-mix(in oklch, var(--car-dark) 30%, transparent), 0 1px 2px color-mix(in oklch, var(--car-dark) 8%, transparent);
+    transition: all 0.3s ease;
+  }
+  .card-premium:hover {
+    box-shadow: 0 24px 45px -18px color-mix(in oklch, var(--car-dark) 24%, transparent);
+    border-color: color-mix(in oklch, var(--car-yellow) 28%, transparent);
+  }
+  
+  /* Hide scrollbar for horizontal scroll */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Glass effect */
+  .glass {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  
+  .glass-dark {
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .qch-phone-input {
+    @apply flex h-11 w-full items-center rounded-lg border border-input bg-white px-3 text-base shadow-xs transition-[color,box-shadow] md:text-sm;
+  }
+
+  .qch-phone-input:focus-within {
+    @apply border-ring ring-3 ring-ring/50;
+  }
+
+  .qch-phone-input .PhoneInputCountry {
+    @apply mr-3 flex items-center gap-1.5 border-r border-gray-200 pr-3;
+  }
+
+  .qch-phone-input .PhoneInputCountrySelect {
+    @apply cursor-pointer;
+  }
+
+  .qch-phone-input .PhoneInputCountryIcon {
+    @apply shadow-none;
+  }
+
+  .qch-phone-input .PhoneInputInput {
+    @apply min-w-0 flex-1 border-0 bg-transparent p-0 text-base outline-none placeholder:text-muted-foreground md:text-sm;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* Custom scrollbar for desktop */
+@media (min-width: 768px) {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #a1a1a1;
+  }
+}
+
+/* Price strikethrough style */
+.price-old {
+  @apply text-muted-foreground line-through text-sm;
+}
+
+.price-new {
+  @apply text-car-red font-bold;
+}
+
+/* Selection color */
+::selection {
+  background: color-mix(in oklch, var(--car-yellow) 18%, transparent);
+  color: inherit;
+}

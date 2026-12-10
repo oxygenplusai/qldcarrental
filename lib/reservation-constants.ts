@@ -1,0 +1,4 @@
+export const MINIMUM_RENTAL_DAYS = 3
+export const MAX_ADVANCE_BOOKING_MONTHS = 6
+export const MAX_RETURN_DATE_ADVANCE_DAYS = 182
+

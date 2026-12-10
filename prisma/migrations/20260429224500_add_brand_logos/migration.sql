@@ -1,0 +1,3 @@
+ALTER TABLE `FilterOption`
+    ADD COLUMN `logoUrl` VARCHAR(191) NULL,
+    ADD COLUMN `logoFileName` VARCHAR(191) NULL;

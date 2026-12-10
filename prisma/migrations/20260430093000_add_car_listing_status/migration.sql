@@ -1,0 +1,2 @@
+ALTER TABLE `Car`
+    ADD COLUMN `isListed` BOOLEAN NOT NULL DEFAULT true;
