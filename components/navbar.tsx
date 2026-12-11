@@ -12,7 +12,6 @@ import { Sheet, SheetClose, SheetContent, SheetDescription, SheetHeader, SheetTi
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/car-rentals", label: "Rent a Car" },
-  { href: "/car-hire-brisbane", label: "Car Hire Brisbane" },
   { href: "/rent-to-own", label: "Rent to Own" },
   { href: "/locations", label: "Locations" },
   { href: "/faq", label: "FAQs" },
@@ -78,14 +77,14 @@ export function Navbar() {
             onClick={() => handleNavigate("/")}
           />
 
-          <div className="hidden items-center justify-center gap-9 lg:flex">
+          <div className="hidden items-center justify-center gap-5 lg:flex xl:gap-8">
             {navLinks.map((link) => (
               <Link
                 key={link.label}
                 href={link.href}
                 onClick={() => handleNavigate(link.href)}
                 onMouseEnter={() => preloadRouteData(link.href)}
-                className="flex items-center gap-2 text-base font-medium text-white/85 transition-colors hover:text-white"
+                className="flex items-center gap-2 whitespace-nowrap text-base font-medium text-white/85 transition-colors hover:text-white"
               >
                 {link.label}
               </Link>
