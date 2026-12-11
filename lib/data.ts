@@ -70,7 +70,7 @@ export const cars: Car[] = [
     slug: "mg-3-2025",
     name: "MG 3 2025",
     category: "Economy Cars",
-    image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600&h=400&fit=crop",
+    image: "/placeholder.svg",
     featured: true,
     prices: {
       monthly: { old: 2300, new: 1750 },
@@ -108,7 +108,7 @@ export const cars: Car[] = [
     slug: "geely-gx3-pro-2026",
     name: "Geely GX3 Pro 2026",
     category: "Economy Cars",
-    image: "https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=600&h=400&fit=crop",
+    image: "/placeholder.svg",
     featured: true,
     prices: {
       monthly: { old: 2500, new: 1299 },
@@ -121,7 +121,7 @@ export const cars: Car[] = [
     slug: "mg-3-2026",
     name: "MG 3 2026",
     category: "Economy Cars",
-    image: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&h=400&fit=crop",
+    image: "/placeholder.svg",
     featured: false,
     prices: {
       monthly: { old: 2400, new: 1999 },
@@ -134,7 +134,7 @@ export const cars: Car[] = [
     slug: "geely-emgrand-2025",
     name: "Geely Emgrand 2025",
     category: "Economy Cars",
-    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&h=400&fit=crop",
+    image: "/placeholder.svg",
     featured: true,
     prices: {
       monthly: { old: 2800, new: 1999 },
@@ -147,7 +147,7 @@ export const cars: Car[] = [
     slug: "geely-emgrand-2026",
     name: "Geely Emgrand 2026",
     category: "Economy Cars",
-    image: "https://images.unsplash.com/photo-1542362567-b07e54358753?w=600&h=400&fit=crop",
+    image: "/placeholder.svg",
     featured: false,
     prices: {
       monthly: { old: 3000, new: 2449 },
@@ -175,21 +175,21 @@ export const promotions: Promotion[] = [
     id: "1",
     title: "Starting Monthly Rental AUD 1499",
     subtitle: "Rent A Car Without Deposit",
-    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600&h=400&fit=crop",
+    image: "/placeholder.svg",
     bgColor: "bg-gradient-to-r from-yellow-400 to-yellow-500",
   },
   {
     id: "2",
     title: "Special Offer For Tourist Only",
     subtitle: "Exclusive rates for visitors",
-    image: "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600&h=400&fit=crop",
+    image: "/placeholder.svg",
     bgColor: "bg-gradient-to-r from-[#0F4C81] to-[#1D6FB8]",
   },
   {
     id: "3",
     title: "Book Your Favourite Car Now for a Month",
     subtitle: "Long term rental deals",
-    image: "https://images.unsplash.com/photo-1493238792000-8113da705763?w=600&h=400&fit=crop",
+    image: "/placeholder.svg",
     bgColor: "bg-gradient-to-r from-gray-800 to-gray-900",
   },
 ]

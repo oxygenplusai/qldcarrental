@@ -62,16 +62,20 @@ export default function ContactPage() {
       <Header />
 
       {/* Hero Section */}
-      <AnimatedSection className="relative bg-car-dark py-16 sm:py-20 lg:py-24 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-car-darker/85 to-car-dark/65" />
-        <div 
-          className="absolute inset-0 bg-cover bg-center opacity-40"
-          style={{ backgroundImage: "url('/contactus.jpeg')" }}
+      <AnimatedSection className="relative bg-[linear-gradient(135deg,#041729_0%,#072540_48%,#0F4C81_100%)] py-16 sm:py-20 lg:py-24 overflow-hidden">
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 opacity-15"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px)",
+            backgroundSize: "48px 48px",
+          }}
         />
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
             <AnimatedHeading as="h1" className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-4 animate-fade-in-up">
-              Contact <span className="text-car-yellow">Queensland Car Rental</span>
+              Contact <span className="text-sky-300">Queensland Car Rental</span>
             </AnimatedHeading>
             <p className="text-gray-300 text-lg sm:text-xl animate-fade-in-up stagger-1">
               We&apos;re here to help you find the perfect car for your needs

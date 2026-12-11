@@ -104,14 +104,23 @@ export function SiteSettingsForm({ initialSettings }: SiteSettingsFormProps) {
 
       <div className="mt-5 overflow-hidden rounded-2xl border border-gray-200 bg-gray-100">
         <div className="relative aspect-[16/7] min-h-56">
-          <Image
-            src={previewImage}
-            alt={heroImage?.altText || "Homepage hero banner preview"}
-            fill
-            className="object-cover"
-            sizes="(max-width: 1024px) 100vw, 900px"
-            priority
-          />
+          {heroImage?.url ? (
+            <Image
+              src={previewImage}
+              alt={heroImage.altText || "Homepage hero banner preview"}
+              fill
+              className="object-cover"
+              sizes="(max-width: 1024px) 100vw, 900px"
+              priority
+            />
+          ) : (
+            <div className="flex h-full w-full flex-col items-center justify-center bg-[linear-gradient(135deg,#041729_0%,#072540_48%,#0F4C81_100%)] px-6 text-center text-white">
+              <p className="text-sm font-semibold tracking-wide text-sky-200">Default Sapphire Backdrop</p>
+              <p className="mt-1 text-xs text-white/75">
+                Choose a custom hero image from the Media Library whenever you are ready.
+              </p>
+            </div>
+          )}
         </div>
       </div>
 

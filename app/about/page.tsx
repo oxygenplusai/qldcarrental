@@ -1,5 +1,4 @@
 import { Metadata } from "next"
-import Image from "next/image"
 import Link from "next/link"
 import { Shield, Award, Users, Car, Clock, Headphones, CheckCircle2, ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -21,7 +20,7 @@ export const metadata: Metadata = {
     title: "About Us",
     description: ABOUT_PAGE_DESCRIPTION,
     path: "/about",
-    image: "/about-us.jpg",
+    image: "/logo.svg",
   }),
 }
 
@@ -140,18 +139,42 @@ export default function AboutPage() {
               </Button>
             </div>
             <div className="relative">
-              <div className="aspect-[4/3] rounded-2xl overflow-hidden">
-                <Image
-                  src="/about.webp"
-                  alt="Faster Car Rental Fleet"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 50vw"
+              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-car-yellow/20 bg-[linear-gradient(135deg,#041729_0%,#072540_48%,#0F4C81_100%)] p-8 text-white shadow-xl flex flex-col justify-between">
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 opacity-15"
+                  style={{
+                    backgroundImage:
+                      "linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px)",
+                    backgroundSize: "40px 40px",
+                  }}
                 />
+                <div className="relative z-10">
+                  <span className="inline-flex rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-sky-200">
+                    Gold Coast &amp; Brisbane
+                  </span>
+                  <h3 className="mt-4 text-2xl font-black leading-tight text-white sm:text-3xl">
+                    Local Service. Zero Airport Queues.
+                  </h3>
+                </div>
+                <ul className="relative z-10 space-y-3 text-sm text-sky-100/85">
+                  <li className="flex items-center gap-2.5">
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-sky-300" />
+                    Direct Arundel depot pickup &amp; local delivery
+                  </li>
+                  <li className="flex items-center gap-2.5">
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-sky-300" />
+                    Transparent daily, weekly &amp; monthly pricing
+                  </li>
+                  <li className="flex items-center gap-2.5">
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-sky-300" />
+                    24/7 local Queensland support team
+                  </li>
+                </ul>
               </div>
               {/* Floating Card */}
-              <div className="absolute -bottom-6 -left-6 bg-car-dark text-white p-6 rounded-xl shadow-2xl max-w-[200px]">
-                <h4 className="text-3xl font-black text-car-yellow">150+</h4>
+              <div className="absolute -bottom-6 -left-6 bg-car-dark text-white p-6 rounded-xl shadow-2xl border border-white/10 max-w-[200px]">
+                <h4 className="text-3xl font-black text-sky-300">150+</h4>
                 <p className="text-sm text-gray-300">Cars Available.</p>
               </div>
             </div>

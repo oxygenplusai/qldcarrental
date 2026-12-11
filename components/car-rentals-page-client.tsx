@@ -219,11 +219,15 @@ function RentalCatalogLayout({
     <div className="min-h-screen bg-gray-50">
       <Header />
 
-      <section className="relative overflow-hidden bg-car-dark py-10 sm:py-12 lg:py-16">
-        <div className="absolute inset-0 bg-gradient-to-r from-car-darker/90 to-car-dark/75" />
+      <section className="relative overflow-hidden bg-[linear-gradient(135deg,#041729_0%,#072540_48%,#0F4C81_100%)] py-10 sm:py-12 lg:py-16">
         <div
-          className="absolute inset-0 bg-cover bg-center opacity-30"
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1920&h=400&fit=crop')" }}
+          aria-hidden="true"
+          className="absolute inset-0 opacity-15"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px)",
+            backgroundSize: "48px 48px",
+          }}
         />
         <div className="container relative z-10 mx-auto px-4">
           <div className="max-w-2xl">

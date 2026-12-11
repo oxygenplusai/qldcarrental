@@ -1,7 +1,6 @@
 import Link from "next/link"
-import Image from "next/image"
 import { connection } from "next/server"
-import { Calendar, MapPin, Briefcase, Star, Shield, Clock, Award } from "lucide-react"
+import { ArrowUpRight, Calendar, Car, Compass, MapPin, Briefcase, Sparkles, Star, Shield, Clock, Award } from "lucide-react"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { HeroSection } from "@/components/hero-section"
@@ -236,54 +235,50 @@ export default async function HomePage() {
               {[
                 {
                   title: "Hatchback Cars",
-                  subtitle: "Experience the thrill",
-                  image: "/hatchback.webp",
+                  subtitle: "Agile city & coastal driving",
                   href: "/car-rentals?type=hatchback-cars",
-                  alt: "Hatchback car hire on the Gold Coast",
+                  icon: Car,
                 },
                 {
                   title: "Sedan Cars",
-                  subtitle: "Travel in style",
-                  image: "/sedan.webp",
+                  subtitle: "Smooth highway comfort",
                   href: "/car-rentals?type=sedan-cars",
-                  alt: "Sedan car hire on the Gold Coast",
+                  icon: Compass,
                 },
                 {
                   title: "Luxury Cars",
-                  subtitle: "Adventure awaits",
-                  image: "/luxury.webp",
+                  subtitle: "Executive & prestige fleet",
                   href: "/car-rentals?type=luxury-cars",
-                  alt: "Luxury car hire on the Gold Coast",
+                  icon: Sparkles,
                 },
                 {
                   title: "SUV Cars",
-                  subtitle: "Smart savings",
-                  image: "/suv.webp",
+                  subtitle: "Space for family & luggage",
                   href: "/car-rentals?type=suv-cars",
-                  alt: "SUV car hire on the Gold Coast",
+                  icon: Shield,
                 },
-              ].map((item, index) => (
-                <Link
-                  key={index}
-                  href={item.href}
-                  className="relative rounded-xl overflow-hidden aspect-4/3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-car-yellow focus-visible:ring-offset-2"
-                  aria-label={`View ${item.title}`}
-                >
-                  <Image
-                    src={item.image}
-                    alt={item.alt}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-110"
-                    sizes="(max-width: 640px) 50vw, 25vw"
-                    loading="lazy"
-                  />
-                  <div className="absolute inset-0 bg-linear-to-t from-car-darker/80 via-car-darker/20 to-transparent" />
-                  <div className="absolute bottom-0 left-0 right-0 p-4">
-                    <h4 className="font-bold text-white text-sm sm:text-base">{item.title}</h4>
-                    <p className="text-gray-300 text-xs">{item.subtitle}</p>
-                  </div>
-                </Link>
-              ))}
+              ].map((item, index) => {
+                const CategoryIcon = item.icon
+                return (
+                  <Link
+                    key={index}
+                    href={item.href}
+                    className="group relative flex aspect-4/3 flex-col justify-between overflow-hidden rounded-xl border border-car-yellow/20 bg-[linear-gradient(145deg,#041729_0%,#072540_52%,#0F4C81_100%)] p-4 sm:p-5 text-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-car-gold/60 hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-car-yellow focus-visible:ring-offset-2"
+                    aria-label={`View ${item.title}`}
+                  >
+                    <div className="flex items-start justify-between">
+                      <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/10 text-sky-200 transition-colors group-hover:bg-white/15 group-hover:text-white">
+                        <CategoryIcon className="h-5 w-5" />
+                      </span>
+                      <ArrowUpRight className="h-4 w-4 text-white/50 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-white text-sm sm:text-base">{item.title}</h4>
+                      <p className="mt-0.5 text-sky-100/75 text-xs">{item.subtitle}</p>
+                    </div>
+                  </Link>
+                )
+              })}
             </div>
           </div>
         </div>
@@ -330,11 +325,14 @@ export default async function HomePage() {
           </div>
         </div>
 
-        {/* Background Image */}
-        <div 
-          className="absolute inset-0 bg-cover bg-center opacity-5"
+        {/* Subtle architectural grid overlay */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 opacity-10"
           style={{
-            backgroundImage: "url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&h=1080&fit=crop')"
+            backgroundImage:
+              "linear-gradient(rgba(255,255,255,0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.12) 1px, transparent 1px)",
+            backgroundSize: "48px 48px",
           }}
         />
       </AnimatedSection>

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next'
+import { Inter, Plus_Jakarta_Sans } from 'next/font/google'
 import { headers } from 'next/headers'
 import Script from 'next/script'
 import { SwrProvider } from "@/components/providers/swr-provider"
@@ -12,7 +13,21 @@ import {
 import { resolveSiteOrigin } from "@/lib/seo/site-origin"
 import './globals.css'
 
-const defaultOgImage = resolveAbsoluteUrl('/banner-hero.jpg')
+const inter = Inter({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-inter',
+  display: 'swap',
+})
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['500', '600', '700', '800'],
+  variable: '--font-plus-jakarta-sans',
+  display: 'swap',
+})
+
+const defaultOgImage = resolveAbsoluteUrl('/logo.svg')
 const googleAnalyticsId = 'G-4Q2M6GSMKB'
 const googleAdsId = 'AW-18171614027'
 const googleTagManagerId = 'GTM-5CW9WFRB'
@@ -121,7 +136,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className="bg-white scroll-smooth"
+      className={`${inter.variable} ${plusJakartaSans.variable} bg-white scroll-smooth`}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
     >

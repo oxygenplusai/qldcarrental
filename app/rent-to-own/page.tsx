@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import Image from "next/image"
 import Link from "next/link"
 import {
   ArrowRight,
@@ -30,7 +29,7 @@ export const metadata: Metadata = {
     title: "Rent to Own Cars Gold Coast & Brisbane",
     description: RENT_TO_OWN_DESCRIPTION,
     path: "/rent-to-own",
-    image: "/banner-hero.jpg",
+    image: "/logo.svg",
   }),
 }
 
@@ -125,16 +124,16 @@ export default function RentToOwnPage() {
       />
       <Header />
 
-      <section className="relative isolate overflow-hidden bg-car-dark py-20 text-white sm:py-24 lg:py-32">
-        <Image
-          src="/banner-hero.jpg"
-          alt="Premium rent to own car fleet on the Gold Coast"
-          fill
-          priority
-          className="object-cover opacity-35"
-          sizes="100vw"
+      <section className="relative isolate overflow-hidden bg-[linear-gradient(135deg,#041729_0%,#072540_48%,#0F4C81_100%)] py-20 text-white sm:py-24 lg:py-32">
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 opacity-15"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px)",
+            backgroundSize: "48px 48px",
+          }}
         />
-        <div className="absolute inset-0 bg-linear-to-r from-car-darker via-car-darker/85 to-car-red/55" />
         <div className="container relative z-10 mx-auto px-4">
           <div className="max-w-4xl">
             <span className="inline-flex rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-sm font-bold uppercase tracking-[0.22em] text-white/80">

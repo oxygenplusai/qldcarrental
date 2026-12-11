@@ -65,7 +65,7 @@ export function buildHomepageGraphJsonLd(options: { imageUrl?: string | null } =
   const websiteId = absoluteUrl("/#website")
   const logoUrl = absoluteUrl(process.env.NEXT_PUBLIC_SITE_LOGO_PATH ?? "/logo.svg")
   const businessImageUrl = absoluteUrl(
-    options.imageUrl ?? process.env.NEXT_PUBLIC_LOCAL_BUSINESS_IMAGE_PATH ?? DEFAULT_HERO_IMAGE
+    options.imageUrl ?? process.env.NEXT_PUBLIC_LOCAL_BUSINESS_IMAGE_PATH ?? "/logo.svg"
   )
   const businessName = envValue("NEXT_PUBLIC_SITE_NAME", DEFAULT_BUSINESS_NAME)
   const alternateName = envValue("NEXT_PUBLIC_ALTERNATE_SITE_NAME", DEFAULT_ALTERNATE_NAME)
