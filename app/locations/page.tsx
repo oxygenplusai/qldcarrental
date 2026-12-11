@@ -18,7 +18,7 @@ import { HeroPicture } from "@/components/hero-picture"
 import { DEFAULT_HERO_IMAGE } from "@/lib/site-defaults"
 import { buildSocialMetadata } from "@/lib/seo/metadata"
 
-const LOCATIONS_TITLE = "Car Hire Locations in Queensland | Queensland Car Hire"
+const LOCATIONS_TITLE = "Car Hire Locations in Queensland | Queensland Car Rental"
 const LOCATIONS_META_DESCRIPTION =
   "Explore car hire locations across the Gold Coast, Brisbane and Queensland, including airports, CBD areas and local pickup points."
 const LOCATIONS_DESCRIPTION =
@@ -89,7 +89,7 @@ export default function LocationsPage() {
       <section className="relative isolate overflow-hidden bg-car-dark py-20 text-white sm:py-24 lg:py-32">
         <HeroPicture
           image={DEFAULT_HERO_IMAGE}
-          alt="Hire car parked on the Gold Coast Esplanade for Queensland car hire locations"
+          alt="Hire car parked on the Gold Coast Esplanade for Queensland car rental locations"
         />
         <div className="absolute inset-0 bg-linear-to-r from-car-darker via-car-darker/85 to-car-red/55" />
 

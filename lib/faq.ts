@@ -22,7 +22,7 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
     "questions": [
       {
         "id": "a1",
-        "question": "What do I need to hire a car with Queensland Car Hire?",
+        "question": "What do I need to hire a car with Queensland Car Rental?",
         "answerHtml": "You need a full driver licence, a Visa or Mastercard credit card in the main driver’s name for the bond, and photo ID. Overseas visitors can use a licence in English, or a licence with a certified English translation or an International Driving Permit. Under-25 drivers can hire selected cars. We confirm everything before your hire starts."
       },
       {

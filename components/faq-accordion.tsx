@@ -22,7 +22,7 @@ export function FAQAccordion({ faqs }: FAQAccordionProps) {
           className={cn(
             "group overflow-hidden rounded-lg border shadow-sm transition-all duration-300",
             openId === faq.id
-              ? "border-car-yellow/25 bg-gradient-to-r from-car-yellow/12 via-white to-white shadow-[0_16px_40px_-28px_rgba(62,5,6,0.45)]"
+              ? "border-car-yellow/25 bg-gradient-to-r from-car-yellow/12 via-white to-white shadow-[0_16px_40px_-28px_rgba(7,37,64,0.45)]"
               : "border-car-yellow/15 bg-white hover:border-car-yellow/25 hover:bg-gradient-to-r hover:from-car-yellow/12 hover:via-white hover:to-white"
           )}
         >

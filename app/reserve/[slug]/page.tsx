@@ -27,8 +27,8 @@ export async function generateMetadata({ params }: ReservePageProps): Promise<Me
       index: false,
       follow: true,
     },
-    title: `Reserve ${car.name} | Queensland Car Hire`,
-    description: `Reserve ${car.name} with QLD Car Hire.`,
+    title: `Reserve ${car.name} | Queensland Car Rental`,
+    description: `Reserve ${car.name} with QLD Car Rental.`,
   }
 }
 

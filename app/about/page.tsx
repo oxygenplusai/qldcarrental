@@ -12,10 +12,10 @@ import { buildPageJsonLd, serializePageJsonLd } from "@/lib/seo/page-json-ld"
 import { buildSocialMetadata } from "@/lib/seo/metadata"
 
 const ABOUT_PAGE_DESCRIPTION =
-  "Learn about Queensland Car Hire: 70+ vehicles, local Gold Coast and Brisbane pickup, 24/7 support and more than 10 years of rental experience."
+  "Learn about Queensland Car Rental: 70+ vehicles, local Gold Coast and Brisbane pickup, 24/7 support and more than 10 years of rental experience."
 
 export const metadata: Metadata = {
-  title: "About Queensland Car Hire | Gold Coast Car Rental",
+  title: "About Queensland Car Rental | Gold Coast Car Rental",
   description: ABOUT_PAGE_DESCRIPTION,
   ...buildSocialMetadata({
     title: "About Us",
@@ -58,7 +58,7 @@ const values = [
 export default function AboutPage() {
   const pageSchema = buildPageJsonLd({
     type: "AboutPage",
-    name: "About Queensland Car Hire",
+    name: "About Queensland Car Rental",
     path: "/about",
     description: ABOUT_PAGE_DESCRIPTION,
   })
@@ -86,7 +86,7 @@ export default function AboutPage() {
               Driving Excellence Across the <span className="text-car-yellow">Gold Coast</span>
             </AnimatedHeading>
             <p className="text-gray-300 text-lg sm:text-xl leading-relaxed animate-fade-in-up stagger-1">
-              Queensland Car Hire has been the trusted choice for travelers seeking more than just a rental car. We skip the corporate airport fatigue to provide high-end vehicles and a level of personalized service that makes your journey truly unforgettable. From local residents to international visitors, we pride ourselves on being the most reliable partner for your Queensland adventure.
+              Queensland Car Rental has been the trusted choice for travelers seeking more than just a rental car. We skip the corporate airport fatigue to provide high-end vehicles and a level of personalized service that makes your journey truly unforgettable. From local residents to international visitors, we pride ourselves on being the most reliable partner for your Queensland adventure.
             </p>
           </div>
         </div>
@@ -123,7 +123,7 @@ export default function AboutPage() {
               </AnimatedHeading>
               <div className="space-y-4 text-gray-600 leading-relaxed">
                 <p>
-                  Queensland Car Hire was built on a single promise: to provide a better, more personal way to drive on the Gold Coast. We saw the long lines and hidden fees at the airport and decided to offer an alternative that values your time and your holiday experience.
+                  Queensland Car Rental was built on a single promise: to provide a better, more personal way to drive on the Gold Coast. We saw the long lines and hidden fees at the airport and decided to offer an alternative that values your time and your holiday experience.
                 </p>
                 <p>
                   Our carefully curated fleet offers everything from sleek, high-performance supercars to reliable, fuel-efficient family vehicles. We don&apos;t just rent cars; we provide the keys to your next Gold Coast adventure with a focus on transparency and quality.

@@ -34,7 +34,7 @@ export default async function AdminLayout({
   return (
     <div className="min-h-screen bg-gray-100">
       <AdminSessionExpiryGuard expiresAt={session.expiresAt.toISOString()} />
-      <header className="border-b border-car-red/40 bg-car-yellow shadow-[0_18px_40px_-28px_rgba(87,4,6,0.9)]">
+      <header className="border-b border-car-red/40 bg-car-yellow shadow-[0_18px_40px_-28px_rgba(7,37,64,0.9)]">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
           <SiteLogo className="shrink-0" imageClassName="h-11 sm:h-12" priority />
           <LogoutButton />

@@ -183,7 +183,7 @@ export const promotions: Promotion[] = [
     title: "Special Offer For Tourist Only",
     subtitle: "Exclusive rates for visitors",
     image: "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600&h=400&fit=crop",
-    bgColor: "bg-gradient-to-r from-red-500 to-red-600",
+    bgColor: "bg-gradient-to-r from-[#0F4C81] to-[#1D6FB8]",
   },
   {
     id: "3",
@@ -197,7 +197,7 @@ export const promotions: Promotion[] = [
 export const faqs: FAQ[] = [
   {
     id: "1",
-    question: "Why choose Queensland Car Hire over airport rentals?",
+    question: "Why choose Queensland Car Rental over airport rentals?",
     answer: "We offer a more personalized experience without the long airport queues and hidden terminal fees. Our diverse fleet ranges from budget-friendly compacts to exotic supercars, ensuring you get the exact vehicle you want, delivered right to your local Gold Coast location or hotel.",
   },
   {

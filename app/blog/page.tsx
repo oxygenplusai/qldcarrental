@@ -14,10 +14,10 @@ const BLOG_PAGE_DESCRIPTION =
   "Car rental guides, road-trip tips, and Queensland travel advice powered by the admin dashboard."
 
 export const metadata: Metadata = {
-  title: "Queensland Car Hire Blog: Travel Tips & Guides",
+  title: "Queensland Car Rental Blog: Travel Tips & Guides",
   description: BLOG_PAGE_DESCRIPTION,
   ...buildSocialMetadata({
-    title: "Queensland Car Hire Blog: Travel Tips & Guides",
+    title: "Queensland Car Rental Blog: Travel Tips & Guides",
     description: BLOG_PAGE_DESCRIPTION,
     path: "/blog",
   }),
@@ -35,7 +35,7 @@ export default async function BlogPage() {
   }
 
   const pageSchema = buildPageJsonLd({
-    name: "Queensland Car Hire Blog",
+    name: "Queensland Car Rental Blog",
     path: "/blog",
     description: BLOG_PAGE_DESCRIPTION,
   })
@@ -51,7 +51,7 @@ export default async function BlogPage() {
       <AnimatedSection className="py-12 sm:py-16 lg:py-20">
         <div className="container mx-auto px-4">
           <h1 className="text-center text-2xl font-black uppercase tracking-tight text-gray-900 sm:text-3xl md:text-4xl lg:text-5xl">
-            Queensland Car Hire Blog: Travel Tips &amp; Guides
+            Queensland Car Rental Blog: Travel Tips &amp; Guides
           </h1>
           <p className="mx-auto mt-3 max-w-2xl text-center text-sm text-gray-500 sm:text-base">
             {BLOG_PAGE_DESCRIPTION}

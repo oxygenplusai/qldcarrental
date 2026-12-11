@@ -197,13 +197,13 @@ export default async function HomePage() {
                 About Us
               </span>
               <h2 className="text-3xl sm:text-4xl font-black text-gray-900 mb-6">
-                About Queensland Car Hire
+                About Queensland Car Rental
               </h2>
               <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4">
                 Gold Coast&apos;s Most Diverse Rental Fleet
               </h3>
               <p className="text-gray-600 leading-relaxed mb-4">
-                Skip the massive airport queues and hidden fees. At Queensland Car Hire, we provide a
+                Skip the massive airport queues and hidden fees. At Queensland Car Rental, we provide a
                 personalized rental experience right in the heart of the Gold Coast. We believe finding
                 the perfect car should be the easiest part of your journey.
               </p>

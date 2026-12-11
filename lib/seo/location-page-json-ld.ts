@@ -31,7 +31,7 @@ export function buildLocationPageJsonLd(location: LocationPageConfig): JsonLdObj
       "@graph": [
         {
           "@type": "LocalBusiness",
-          name: "QLD Car Hire",
+          name: "QLD Car Rental",
           url: pageUrl,
           telephone: "+611800753227",
           address: {
@@ -94,7 +94,7 @@ export function buildLocationPageJsonLd(location: LocationPageConfig): JsonLdObj
       "@graph": [
         {
           "@type": "LocalBusiness",
-          name: "QLD Car Hire - Gold Coast Airport",
+          name: "QLD Car Rental - Gold Coast Airport",
           url: pageUrl,
           telephone: "+611800753227",
           address: {
@@ -153,7 +153,7 @@ export function buildLocationPageJsonLd(location: LocationPageConfig): JsonLdObj
       "@graph": [
         {
           "@type": "LocalBusiness",
-          name: "QLD Car Hire - Surfers Paradise",
+          name: "QLD Car Rental - Surfers Paradise",
           url: pageUrl,
           telephone: "+611800753227",
           address: {
@@ -211,7 +211,7 @@ export function buildLocationPageJsonLd(location: LocationPageConfig): JsonLdObj
       "@graph": [
         {
           "@type": "LocalBusiness",
-          name: "QLD Car Hire - Southport",
+          name: "QLD Car Rental - Southport",
           url: pageUrl,
           telephone: "+611800753227",
           address: {
@@ -269,7 +269,7 @@ export function buildLocationPageJsonLd(location: LocationPageConfig): JsonLdObj
       "@graph": [
         {
           "@type": "LocalBusiness",
-          name: "QLD Car Hire - Broadbeach",
+          name: "QLD Car Rental - Broadbeach",
           url: pageUrl,
           telephone: "+611800753227",
           address: {
@@ -327,7 +327,7 @@ export function buildLocationPageJsonLd(location: LocationPageConfig): JsonLdObj
       "@graph": [
         {
           "@type": "LocalBusiness",
-          name: "QLD Car Hire - Burleigh Heads",
+          name: "QLD Car Rental - Burleigh Heads",
           url: pageUrl,
           telephone: "+611800753227",
           address: {
@@ -385,7 +385,7 @@ export function buildLocationPageJsonLd(location: LocationPageConfig): JsonLdObj
       "@graph": [
         {
           "@type": "LocalBusiness",
-          name: "QLD Car Hire - Coolangatta",
+          name: "QLD Car Rental - Coolangatta",
           url: pageUrl,
           telephone: "+611800753227",
           address: {
@@ -443,7 +443,7 @@ export function buildLocationPageJsonLd(location: LocationPageConfig): JsonLdObj
       {
         "@type": "AutoRental",
         "@id": "https://qldcarhire.com.au/#business",
-        name: "Queensland Car Hire",
+        name: "Queensland Car Rental",
         url: pageUrl,
         image: absoluteUrl(location.heroImage),
         address: {

@@ -20,10 +20,10 @@ export async function generateMetadata({ params }: RootSlugPageProps): Promise<M
     return {}
   }
 
-  const title = location.seoTitle ?? `Car Hire ${location.displayName} | QLD Car Hire`
+  const title = location.seoTitle ?? `Car Hire ${location.displayName} | QLD Car Rental`
   const description =
     location.seoDescription ??
-    `Car hire ${location.displayName} with QLD Car Hire. Compare economy cars, sedans, SUVs and luxury rentals with local pickup guidance and transparent pricing.`
+    `Car hire ${location.displayName} with QLD Car Rental. Compare economy cars, sedans, SUVs and luxury rentals with local pickup guidance and transparent pricing.`
 
   return {
     title: {

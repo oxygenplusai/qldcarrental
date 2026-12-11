@@ -3,8 +3,8 @@ import { DEFAULT_HERO_IMAGE } from "@/lib/site-defaults"
 import { buildCanonicalUrl } from "@/lib/seo/canonical"
 import { resolveSiteOrigin } from "@/lib/seo/site-origin"
 
-export const SITE_NAME = "QLD Car Hire"
-export const DEFAULT_PAGE_TITLE = "Car Hire Gold Coast & Brisbane from $69/day | Queensland Car Hire"
+export const SITE_NAME = "QLD Car Rental"
+export const DEFAULT_PAGE_TITLE = "Car Hire Gold Coast & Brisbane from $69/day | Queensland Car Rental"
 export const DEFAULT_PAGE_DESCRIPTION =
   "Car hire on the Gold Coast and in Brisbane from $69/day. 70+ vehicles, free delivery in the main Gold Coast areas, no airport queues. Call 1800 753 227."
 

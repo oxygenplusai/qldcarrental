@@ -17,7 +17,7 @@
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
   --muted-foreground: oklch(0.556 0 0);
-  --accent: #9E0508;
+  --accent: #0F4C81;
   --accent-foreground: oklch(0.145 0 0);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);
@@ -26,12 +26,12 @@
   --ring: oklch(0.708 0 0);
   --radius: 0.625rem;
 
-  /* Custom car rental theme colors */
-  --car-yellow: #9E0508;
-  --car-red: #7F0306;
-  --car-dark: #3D0506;
-  --car-darker: #210203;
-  --car-gold: #C4080C;
+  /* Custom car rental theme colors (Sapphire Blue) */
+  --car-yellow: #0F4C81;
+  --car-red: #0A365C;
+  --car-dark: #072540;
+  --car-darker: #041729;
+  --car-gold: #1D6FB8;
 }
 
 @theme inline {

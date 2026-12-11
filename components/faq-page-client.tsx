@@ -162,7 +162,7 @@ export function FAQPageClient() {
   return (
     <>
       <section className="relative overflow-hidden bg-car-dark py-10 text-white sm:py-16 lg:py-20">
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,#210203_0%,#3d0506_55%,#7f0306_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(135deg,#041729_0%,#072540_55%,#0a365c_100%)]" />
         <div
           className="absolute inset-0 opacity-25"
           style={{
@@ -190,7 +190,7 @@ export function FAQPageClient() {
               Car Hire FAQs
             </h1>
             <p className="mx-auto mt-[18px] max-w-3xl text-base leading-7 text-white/85 sm:text-lg">
-              Everything you need to know about hiring a car, scooter or prestige car with Queensland Car Hire on the Gold Coast and in Brisbane.
+              Everything you need to know about renting a car, scooter or prestige car with Queensland Car Rental on the Gold Coast and in Brisbane.
               {" "}Can’t find your answer? Call{" "}
               <a href="tel:+611800753227" className="font-bold text-white underline underline-offset-4">1800 753 227</a>{" "}
               or message us on{" "}

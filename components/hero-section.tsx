@@ -30,7 +30,7 @@ export function HeroSection({ heroImage, heroHeading, heroSubheading }: HeroSect
       <div className="relative min-h-[56vh] w-full overflow-hidden md:min-h-[66vh] lg:min-h-[90vh]">
         <HeroPicture
           image={resolvedHeroImage}
-          alt="Hire car parked on the Gold Coast Esplanade for Queensland car hire"
+          alt="Hire car parked on the Gold Coast Esplanade for Queensland car rental"
         />
         <div className="absolute inset-0 bg-linear-to-r from-car-darker/45 via-car-darker/20 to-car-darker/35" />
         <div className="absolute inset-x-0 top-0 h-40 bg-linear-to-b from-car-darker/30 to-transparent" />

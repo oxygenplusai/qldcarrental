@@ -94,7 +94,7 @@ export function Navbar() {
 
           <a
             href="tel:+611800753227"
-            aria-label="Call Queensland Car Hire on 1800 753 227"
+            aria-label="Call Queensland Car Rental on 1800 753 227"
             className="hidden h-9 items-center gap-1.5 rounded-lg bg-white px-3 text-sm font-bold text-car-yellow transition-colors hover:bg-white/95 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70 lg:inline-flex lg:h-10 lg:px-3.5"
           >
             <Phone className="h-3.5 w-3.5" />
@@ -104,7 +104,7 @@ export function Navbar() {
           <div className="col-start-3 flex items-center gap-2 justify-self-end lg:hidden">
             <a
               href="tel:+611800753227"
-              aria-label="Call Queensland Car Hire on 1800 753 227"
+              aria-label="Call Queensland Car Rental on 1800 753 227"
               className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/30 text-white transition-colors hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
             >
               <Phone className="h-5 w-5" />

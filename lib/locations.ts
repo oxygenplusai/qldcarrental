@@ -152,11 +152,11 @@ function buildIntroText(displayName: string, locationType: LocationPageType, par
         ? "local stays, hotel delivery, apartment pickups, beach days, business meetings, and flexible suburban travel"
         : "city stays, airport transfers, family holidays, business trips, weekend escapes, and longer Queensland road trips"
 
-  return `Car hire ${displayName} should be simple, transparent, and planned around the way you actually travel. QLD Car Hire supports customers in ${areaLabel} with practical pickup options, clear communication, and a fleet that covers everyday economy cars, comfortable sedans, family SUVs, and premium vehicles. Instead of forcing every customer into the same counter process, our team helps confirm the right pickup point, vehicle type, timing, and delivery option before the booking is finalised. That matters in Queensland, where travel plans often include luggage, hotel check-ins, beach gear, family members, airport timing, and longer drives between coastal and inland destinations.
+  return `Car hire ${displayName} should be simple, transparent, and planned around the way you actually travel. QLD Car Rental supports customers in ${areaLabel} with practical pickup options, clear communication, and a fleet that covers everyday economy cars, comfortable sedans, family SUVs, and premium vehicles. Instead of forcing every customer into the same counter process, our team helps confirm the right pickup point, vehicle type, timing, and delivery option before the booking is finalised. That matters in Queensland, where travel plans often include luggage, hotel check-ins, beach gear, family members, airport timing, and longer drives between coastal and inland destinations.
 
 When you book car hire ${displayName}, the goal is to remove uncertainty before you arrive. We help you understand where collection can happen, what information is needed, whether delivery is practical for your address, and which vehicle category makes sense for your route. Customers use this location for ${locationPhrase}. Pricing is explained before confirmation, so there are no hidden surprises at pickup. If you need a short daily hire, a longer rental, a larger SUV, or a premium vehicle for a specific occasion, the booking team can guide the choice based on your dates and passenger needs.
 
-This location page is designed to help travellers compare pickup options before calling or browsing the fleet. You can review popular vehicle categories, local pickup notes, nearby areas, common questions, and suggested drives from ${displayName}. If your itinerary changes, contact the team early so the pickup plan can be adjusted. QLD Car Hire keeps the process local, responsive, and focused on getting you on the road with the right vehicle for your Queensland trip.`
+This location page is designed to help travellers compare pickup options before calling or browsing the fleet. You can review popular vehicle categories, local pickup notes, nearby areas, common questions, and suggested drives from ${displayName}. If your itinerary changes, contact the team early so the pickup plan can be adjusted. QLD Car Rental keeps the process local, responsive, and focused on getting you on the road with the right vehicle for your Queensland trip.`
 }
 
 function buildLocalTips(displayName: string, locationType: LocationPageType, parentCity?: string) {
@@ -168,7 +168,7 @@ function buildLocalTips(displayName: string, locationType: LocationPageType, par
 
   return `Before booking car hire ${displayName}, think carefully about your first hour after pickup and your final return plan. Queensland travel can involve busy beach roads, event traffic, toll routes, hotel loading zones, and longer distances than visitors expect. If you are staying around ${areaLabel}, choose a vehicle with enough luggage room rather than selecting only by daily price. A compact car is useful for short city trips and tight parking, while an SUV is usually better for families, surf equipment, prams, golf bags, or multi-stop holidays. Premium and luxury vehicles should be booked earlier because availability can change quickly around weekends, holidays, school breaks, and major events.
 
-For smoother collection, confirm your pickup address, phone number, driver details, and expected arrival time before the booking day.${airportAdvice} Ask about toll roads if your route includes Brisbane, the Gold Coast, airport corridors, or longer highway travel. If you plan to visit beaches, national parks, theme parks, shopping centres, or regional towns from ${displayName}, allow extra travel time and check parking conditions in advance. The safest approach is to call QLD Car Hire with your dates and route so the team can recommend the right vehicle category and pickup arrangement.`
+For smoother collection, confirm your pickup address, phone number, driver details, and expected arrival time before the booking day.${airportAdvice} Ask about toll roads if your route includes Brisbane, the Gold Coast, airport corridors, or longer highway travel. If you plan to visit beaches, national parks, theme parks, shopping centres, or regional towns from ${displayName}, allow extra travel time and check parking conditions in advance. The safest approach is to call QLD Car Rental with your dates and route so the team can recommend the right vehicle category and pickup arrangement.`
 }
 
 function buildFaqs(displayName: string, locationType: LocationPageType): LocationFaq[] {
@@ -177,7 +177,7 @@ function buildFaqs(displayName: string, locationType: LocationPageType): Locatio
   return [
     {
       question: `Can I book car hire ${displayName} online or by phone?`,
-      answer: `Yes. You can browse available vehicle categories online, then call QLD Car Hire to confirm car hire ${displayName}${airportLabel}, pricing, pickup timing, and delivery details.`,
+      answer: `Yes. You can browse available vehicle categories online, then call QLD Car Rental to confirm car hire ${displayName}${airportLabel}, pricing, pickup timing, and delivery details.`,
     },
     {
       question: `Is delivery available for car hire ${displayName}?`,
@@ -202,7 +202,7 @@ function buildFaqs(displayName: string, locationType: LocationPageType): Locatio
     {
       question: "Are there hidden fees?",
       answer:
-        "QLD Car Hire focuses on transparent pricing. Any delivery, toll, return, or special-condition charges should be discussed before the booking is confirmed.",
+        "QLD Car Rental focuses on transparent pricing. Any delivery, toll, return, or special-condition charges should be discussed before the booking is confirmed.",
     },
   ]
 }
@@ -345,7 +345,7 @@ export const locationPages: LocationPageConfig[] = [
     displayName: "Gold Coast",
     slug: "car-hire-gold-coast",
     h1: "Car Hire Gold Coast",
-    seoTitle: "Car Hire Gold Coast | Local Pickup, No Queues | QLD Car Hire",
+    seoTitle: "Car Hire Gold Coast | Local Pickup, No Queues | QLD Car Rental",
     seoDescription:
       "Hire a car on the Gold Coast from $69/day. Local fleet, no airport queues. Pick up from Arundel and explore 57km of coastline. Book online or call +61 1800753227",
     region: "Gold Coast",
@@ -366,7 +366,7 @@ export const locationPages: LocationPageConfig[] = [
     displayName: "Gold Coast Airport",
     slug: "car-hire-gold-coast-airport",
     h1: "Car Hire Gold Coast Airport",
-    seoTitle: "Car Hire Gold Coast Airport | No Queues | QLD Car Hire",
+    seoTitle: "Car Hire Gold Coast Airport | No Queues | QLD Car Rental",
     seoDescription:
       "Pick up your hire car near Gold Coast Airport (OOL). Skip terminal queues - we deliver or you collect from our Arundel depot 12 mins away. From $69/day.",
     parentCity: "Gold Coast",
@@ -395,7 +395,7 @@ export const locationPages: LocationPageConfig[] = [
     displayName: "Surfers Paradise",
     slug: "car-hire-surfers-paradise",
     h1: "Car Hire Surfers Paradise",
-    seoTitle: "Car Hire Surfers Paradise | Beaches & Parks | QLD Car Hire",
+    seoTitle: "Car Hire Surfers Paradise | Beaches & Parks | QLD Car Rental",
     seoDescription:
       "Hire a car in Surfers Paradise and see the Gold Coast on your schedule. Theme parks in 35 min, Byron Bay in 90. No midnight surge pricing. From $69/day.",
     parentCity: "Gold Coast",
@@ -423,7 +423,7 @@ export const locationPages: LocationPageConfig[] = [
     displayName: "Broadbeach",
     slug: "car-hire-broadbeach",
     h1: "Car Hire Broadbeach",
-    seoTitle: "Car Hire Broadbeach | Pacific Fair & The Star | QLD Car Hire",
+    seoTitle: "Car Hire Broadbeach | Pacific Fair & The Star | QLD Car Rental",
     seoDescription:
       "Hire a car in Broadbeach from $69/day. Explore Pacific Fair, The Star Casino, and the Gold Coast's best dining strip. Hotel delivery available. Book now.",
     parentCity: "Gold Coast",
@@ -451,7 +451,7 @@ export const locationPages: LocationPageConfig[] = [
     displayName: "Southport",
     slug: "car-hire-southport",
     h1: "Car Hire Southport",
-    seoTitle: "Car Hire Southport | CBD & Broadwater | QLD Car Hire",
+    seoTitle: "Car Hire Southport | CBD & Broadwater | QLD Car Rental",
     seoDescription:
       "Hire a car in Southport, the Gold Coast's CBD. Easy M1 access, Broadwater Parklands, GCUH, and HOTA nearby. Hotel delivery available. From $69/day.",
     parentCity: "Gold Coast",
@@ -479,7 +479,7 @@ export const locationPages: LocationPageConfig[] = [
     displayName: "Burleigh Heads",
     slug: "car-hire-burleigh-heads",
     h1: "Car Hire Burleigh Heads",
-    seoTitle: "Car Hire Burleigh Heads | James St & Beyond | QLD Car Hire",
+    seoTitle: "Car Hire Burleigh Heads | James St & Beyond | QLD Car Rental",
     seoDescription:
       "Explore Burleigh Heads and the Gold Coast hinterland by hire car. National park koalas, James Street cafes, and Byron Bay in 80 minutes. From $69/day.",
     parentCity: "Gold Coast",
@@ -507,7 +507,7 @@ export const locationPages: LocationPageConfig[] = [
     displayName: "Coolangatta",
     slug: "car-hire-coolangatta",
     h1: "Car Hire Coolangatta",
-    seoTitle: "Car Hire Coolangatta | OOL Airport & Byron | QLD Car Hire",
+    seoTitle: "Car Hire Coolangatta | OOL Airport & Byron | QLD Car Rental",
     seoDescription:
       "Hire a car in Coolangatta from $69/day. Minutes from OOL Airport. Explore Kirra, Rainbow Bay, and drive to Byron Bay in 70 minutes. Book now.",
     parentCity: "Gold Coast",
@@ -534,7 +534,7 @@ export const locationPages: LocationPageConfig[] = [
     type: "city",
     displayName: "Brisbane",
     slug: "car-hire-brisbane",
-    seoTitle: "Car Hire Brisbane | Affordable Car Rental QLD | QLD Car Hire",
+    seoTitle: "Car Hire Brisbane | Affordable Car Rental QLD | QLD Car Rental",
     seoDescription:
       "Rent a car in Brisbane from $69/day. Citywide pickup including CBD, South Brisbane and the Airport. 70+ vehicles, no hidden fees, free roadside assist.",
     region: "Brisbane",
@@ -554,7 +554,7 @@ export const locationPages: LocationPageConfig[] = [
     type: "airport",
     displayName: "Brisbane Airport",
     slug: "car-hire-brisbane-airport",
-    seoTitle: "Car Hire Brisbane Airport (BNE) | Terminal Pickup | QLD Car Hire",
+    seoTitle: "Car Hire Brisbane Airport (BNE) | Terminal Pickup | QLD Car Rental",
     seoDescription:
       "Hire car at Brisbane Airport (BNE), both terminals. No queues, no hidden fees, 24/7 collection. Economy to luxury from $35/day. Book in 60 seconds.",
     parentCity: "Brisbane",
@@ -927,7 +927,7 @@ export const locationFaqs: LocationFaq[] = [
   {
     question: "Can I pick up a hire car across the Gold Coast?",
     answer:
-      "Yes. QLD Car Hire supports Gold Coast pickup and delivery options including Arundel, Broadbeach, Surfers Paradise, Southport, Burleigh Heads, Coolangatta, and Gold Coast Airport.",
+      "Yes. QLD Car Rental supports Gold Coast pickup and delivery options including Arundel, Broadbeach, Surfers Paradise, Southport, Burleigh Heads, Coolangatta, and Gold Coast Airport.",
   },
   {
     question: "Do you offer airport collection?",
@@ -952,7 +952,7 @@ export const locationFaqs: LocationFaq[] = [
   {
     question: "How do I confirm the nearest pickup point?",
     answer:
-      "Call QLD Car Hire or send your travel details online. The team will confirm the nearest practical pickup point for your dates and vehicle type.",
+      "Call QLD Car Rental or send your travel details online. The team will confirm the nearest practical pickup point for your dates and vehicle type.",
   },
 ]
 

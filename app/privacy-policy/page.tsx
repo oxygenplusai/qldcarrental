@@ -5,7 +5,7 @@ import { buildPageJsonLd, serializePageJsonLd } from "@/lib/seo/page-json-ld"
 import { buildSocialMetadata } from "@/lib/seo/metadata"
 
 const PRIVACY_PAGE_DESCRIPTION =
-  "Read how Queensland Car Hire collects, uses, and protects your personal information in accordance with the Australian Privacy Principles."
+  "Read how Queensland Car Rental collects, uses, and protects your personal information in accordance with the Australian Privacy Principles."
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -21,7 +21,7 @@ const privacySections = [
   {
     title: "1. Introduction",
     content: [
-      "Queensland Car Hire (\"we,\" \"us,\" or \"our\") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard your personal information in accordance with the Australian Privacy Principles.",
+      "Queensland Car Rental (\"we,\" \"us,\" or \"our\") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard your personal information in accordance with the Australian Privacy Principles.",
     ],
   },
   {

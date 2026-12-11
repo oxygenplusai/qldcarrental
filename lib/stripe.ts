@@ -18,7 +18,7 @@ export function getStripeClient() {
   if (!stripeClient) {
     stripeClient = new Stripe(config.secretKey, {
       appInfo: {
-        name: "Queensland Car Hire",
+        name: "Queensland Car Rental",
       },
       maxNetworkRetries: 2,
     })

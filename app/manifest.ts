@@ -2,14 +2,14 @@ import type { MetadataRoute } from "next"
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "QLD Car Hire",
-    short_name: "QLD Car Hire",
-    description: "Gold Coast car hire and vehicle rental from QLD Car Hire.",
+    name: "Queensland Car Rental",
+    short_name: "QLD Car Rental",
+    description: "Gold Coast car rental and vehicle hire from Queensland Car Rental.",
     start_url: "/",
     scope: "/",
     display: "standalone",
-    background_color: "#b00008",
-    theme_color: "#b00008",
+    background_color: "#0F4C81",
+    theme_color: "#0F4C81",
     icons: [
       {
         src: "/android-chrome-192x192.png",

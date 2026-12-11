@@ -10,13 +10,13 @@ import { buildPageJsonLd, serializePageJsonLd } from "@/lib/seo/page-json-ld"
 import { buildSocialMetadata } from "@/lib/seo/metadata"
 
 const CONTACT_PAGE_DESCRIPTION =
-  "Contact Queensland Car Hire for Gold Coast and Brisbane car hire, pickup and delivery. Call 1800 753 227 or use WhatsApp."
+  "Contact Queensland Car Rental for Gold Coast and Brisbane car hire, pickup and delivery. Call 1800 753 227 or use WhatsApp."
 
 export const metadata: Metadata = {
-  title: "Contact Queensland Car Hire",
+  title: "Contact Queensland Car Rental",
   description: CONTACT_PAGE_DESCRIPTION,
   ...buildSocialMetadata({
-    title: "Contact Queensland Car Hire",
+    title: "Contact Queensland Car Rental",
     description: CONTACT_PAGE_DESCRIPTION,
     path: "/contact",
   }),
@@ -44,7 +44,7 @@ const contactLocations = [
 export default function ContactPage() {
   const pageSchema = buildPageJsonLd({
     type: "ContactPage",
-    name: "Contact Queensland Car Hire",
+    name: "Contact Queensland Car Rental",
     path: "/contact",
     description: CONTACT_PAGE_DESCRIPTION,
     contact: {
@@ -71,7 +71,7 @@ export default function ContactPage() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
             <AnimatedHeading as="h1" className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-4 animate-fade-in-up">
-              Contact <span className="text-car-yellow">Queensland Car Hire</span>
+              Contact <span className="text-car-yellow">Queensland Car Rental</span>
             </AnimatedHeading>
             <p className="text-gray-300 text-lg sm:text-xl animate-fade-in-up stagger-1">
               We&apos;re here to help you find the perfect car for your needs
@@ -247,7 +247,7 @@ export default function ContactPage() {
               <div className="mt-6 h-64 overflow-hidden rounded-xl border border-gray-200 bg-gray-100">
                 <iframe
                   src={GOOGLE_MAP_EMBED_URL}
-                  title="Queensland Car Hire Arundel location map"
+                  title="Queensland Car Rental Arundel location map"
                   className="h-full w-full"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

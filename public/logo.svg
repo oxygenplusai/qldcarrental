@@ -1,0 +1,12 @@
+<svg width="280" height="72" viewBox="0 0 280 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="280" height="72" rx="14" fill="#0F4C81" />
+  <rect x="12" y="12" width="48" height="48" rx="12" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.5" />
+  <path d="M21 46.5C28.5 42.2 43.5 42.2 51 46.5" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M22.5 40.5L25.4 32.8C26.2 30.7 28.2 29.3 30.5 29.3H41.5C43.8 29.3 45.8 30.7 46.6 32.8L49.5 40.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M21.5 40.5H50.5C51.6 40.5 52.5 39.6 52.5 38.5V37.2C52.5 36.1 51.6 35.2 50.5 35.2H21.5C20.4 35.2 19.5 36.1 19.5 37.2V38.5C19.5 39.6 20.4 40.5 21.5 40.5Z" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
+  <circle cx="27" cy="40.5" r="2.6" fill="#FFFFFF" />
+  <circle cx="45" cy="40.5" r="2.6" fill="#FFFFFF" />
+  <text x="72" y="34" fill="#FFFFFF" font-family="Arial, Helvetica, system-ui, sans-serif" font-size="19" font-weight="800" letter-spacing="1.8">QUEENSLAND</text>
+  <rect x="72" y="40.5" width="22" height="2" rx="1" fill="#93C5FD" />
+  <text x="100" y="48" fill="#DBEAFE" font-family="Arial, Helvetica, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="3.4">CAR RENTAL</text>
+</svg>

@@ -394,7 +394,7 @@ async function createStripeHostedCheckoutSession(
             currency: input.currency.toLowerCase(),
             unit_amount: input.amountCents,
             product_data: {
-              name: `Queensland Car Hire - ${input.carName}`.slice(0, 250),
+              name: `Queensland Car Rental - ${input.carName}`.slice(0, 250),
               description: `${input.confirmationNumber} - ${getPaymentDescription(input.paymentOption)} - GST included`.slice(
                 0,
                 500,

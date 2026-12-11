@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: RentalsCategoryPageProps): Pr
 
   if (locationCity.slug === "gold-coast" && carType.slug === "hatchback-cars") {
     return {
-      title: "Hatchback Hire Gold Coast | Queensland Car Hire",
+      title: "Hatchback Hire Gold Coast | Queensland Car Rental",
       description:
         "Small, easy-to-park hatchbacks for hire on the Gold Coast from $69/day, with insurance included and free delivery in the main areas.",
     }
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: RentalsCategoryPageProps): Pr
 
   if (locationCity.slug === "gold-coast" && carType.slug === "economy-cars") {
     return {
-      title: "Economy Car & Scooter Hire Gold Coast | Queensland Car Hire",
+      title: "Economy Car & Scooter Hire Gold Coast | Queensland Car Rental",
       description:
         "Budget-friendly cars and scooters for hire on the Gold Coast. Scooters and Vespas from $40/day, cars from $69/day.",
     }
@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: RentalsCategoryPageProps): Pr
 
   if (locationCity.slug === "gold-coast" && carType.slug === "luxury-cars") {
     return {
-      title: "Luxury Car Hire Gold Coast | Queensland Car Hire",
+      title: "Luxury Car Hire Gold Coast | Queensland Car Rental",
       description:
         "Hire luxury and prestige cars on the Gold Coast: Mercedes-Benz, BMW, Range Rover, Porsche and more. Delivered to your hotel or Airbnb.",
     }
@@ -53,7 +53,7 @@ export async function generateMetadata({ params }: RentalsCategoryPageProps): Pr
 
   if (locationCity.slug === "brisbane" && carType.slug === "economy-cars") {
     return {
-      title: "Economy Car & E-Scooter Hire Brisbane | Queensland Car Hire",
+      title: "Economy Car & E-Scooter Hire Brisbane | Queensland Car Rental",
       description:
         "Affordable cars and e-scooters for hire in Brisbane, with delivery or pickup in the CBD and inner suburbs.",
     }
@@ -61,14 +61,14 @@ export async function generateMetadata({ params }: RentalsCategoryPageProps): Pr
 
   if (locationCity.slug === "brisbane" && carType.slug === "luxury-cars") {
     return {
-      title: "Luxury Car Hire Brisbane | Queensland Car Hire",
+      title: "Luxury Car Hire Brisbane | Queensland Car Rental",
       description:
         "Hire luxury and prestige cars in Brisbane, including Bentley, Mercedes-AMG and Lamborghini Urus. Brisbane Airport meet & greet available.",
     }
   }
 
   return {
-    title: `${carType.label} in ${locationCity.name} | Queensland Car Hire`,
+    title: `${carType.label} in ${locationCity.name} | Queensland Car Rental`,
     description: `Explore ${carType.label.toLowerCase()} available in ${locationCity.name}, ${locationCity.state.name}.`,
   }
 }

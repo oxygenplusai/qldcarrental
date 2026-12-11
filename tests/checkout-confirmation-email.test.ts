@@ -109,7 +109,7 @@ describe("checkout confirmation email", () => {
       const email = buildCheckoutConfirmationEmail(paidSession)
 
       assert.equal(email.to, "jane@example.com")
-      assert.equal(email.subject, "Queensland Car Hire confirmation QCH-20260915-ABC123")
+      assert.equal(email.subject, "Queensland Car Rental confirmation QCH-20260915-ABC123")
       assert.match(email.html, /Payment confirmed/)
       assert.match(email.html, /QCH-20260915-ABC123/)
       assert.match(email.html, /2016 Citroen Citroen C2/)

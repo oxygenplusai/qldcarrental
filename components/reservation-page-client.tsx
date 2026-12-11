@@ -844,8 +844,8 @@ export function ReservationPageClient({ car }: ReservationPageClientProps) {
       <div
         className={`relative w-full rounded-lg border p-4 text-left transition-colors sm:p-5 ${
           coverage === "full"
-            ? "border-red-500 bg-red-50/40"
-            : "border-gray-200 bg-white hover:border-red-200 hover:bg-red-50/20"
+            ? "border-car-yellow bg-car-yellow/5"
+            : "border-gray-200 bg-white hover:border-car-yellow/40 hover:bg-car-yellow/[0.03]"
         }`}
       >
         <button
@@ -853,7 +853,7 @@ export function ReservationPageClient({ car }: ReservationPageClientProps) {
           role="checkbox"
           aria-checked={coverage === "full"}
           aria-label="Add excess reduction"
-          className="absolute inset-0 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500/30"
+          className="absolute inset-0 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-car-yellow/30"
           onClick={() => setCoverage((current) => (current === "full" ? "none" : "full"))}
         />
         <div className="pointer-events-none relative z-10 min-w-0">
@@ -875,7 +875,7 @@ export function ReservationPageClient({ car }: ReservationPageClientProps) {
               aria-hidden="true"
               className={`flex h-6 w-6 shrink-0 items-center justify-center rounded border transition-colors ${
                 coverage === "full"
-                  ? "border-red-600 bg-red-600 text-white"
+                  ? "border-car-yellow bg-car-yellow text-white"
                   : "border-gray-300 bg-white"
               }`}
             >
@@ -1300,7 +1300,7 @@ export function ReservationPageClient({ car }: ReservationPageClientProps) {
                     htmlFor="rental-terms-agreement"
                     className="min-w-0 cursor-pointer text-sm font-medium leading-6 text-gray-700"
                   >
-                    I have read and agree to the Queensland Car Hire Rental{" "}
+                    I have read and agree to the Queensland Car Rental{" "}
                     <Link
                       href="/terms-and-conditions"
                       className="font-bold text-car-yellow underline-offset-4 hover:text-car-red hover:underline"

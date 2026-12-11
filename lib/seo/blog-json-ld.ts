@@ -8,7 +8,7 @@ interface JsonLdObject {
   [key: string]: JsonLdValue | undefined
 }
 
-const DEFAULT_SITE_BRAND_NAME = "Queensland Car Hire"
+const DEFAULT_SITE_BRAND_NAME = "Queensland Car Rental"
 
 function compactJsonLd(value: JsonLdValue | undefined): JsonLdValue | undefined {
   if (Array.isArray(value)) {

@@ -12,8 +12,8 @@ import { getCheckoutAccessCookieName } from "@/lib/checkout-access"
 import { getCheckoutConfirmation } from "@/lib/services/checkout-confirmation"
 
 export const metadata: Metadata = {
-  title: "Checkout Confirmation | QLD Car Hire",
-  description: "Review your Queensland Car Hire checkout confirmation.",
+  title: "Checkout Confirmation | QLD Car Rental",
+  description: "Review your Queensland Car Rental checkout confirmation.",
 }
 export const dynamic = "force-dynamic"
 export const revalidate = 0
@@ -94,7 +94,7 @@ function PaidConfirmation({ confirmation }: { confirmation: Awaited<ReturnType<t
     <div className="grid gap-6 p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_320px]">
       <div className="min-w-0">
         <p className="text-sm leading-6 text-gray-600">
-          Your payment has been confirmed by {providerName}. Queensland Car Hire will use these details to finalise the rental
+          Your payment has been confirmed by {providerName}. Queensland Car Rental will use these details to finalise the rental
           handover.
         </p>
 
@@ -246,7 +246,7 @@ function getPendingStatusMessage(status: string, provider: "STRIPE" | null) {
     return "This checkout session expired before payment was confirmed. No final booking confirmation has been generated."
   }
 
-  return `${providerName} redirected you back to Queensland Car Hire, but the payment has not been confirmed yet. The final confirmation and order details will appear only after ${providerName} confirms the payment.`
+  return `${providerName} redirected you back to Queensland Car Rental, but the payment has not been confirmed yet. The final confirmation and order details will appear only after ${providerName} confirms the payment.`
 }
 
 function getPaymentProviderName(provider: "STRIPE" | null) {

@@ -19,7 +19,7 @@ interface PageJsonLdInput {
   }
 }
 
-const DEFAULT_SITE_NAME = "Queensland Car Hire"
+const DEFAULT_SITE_NAME = "Queensland Car Rental"
 const CONTACT_LOCATIONS: JsonLdObject[] = [
   {
     "@type": "Place",

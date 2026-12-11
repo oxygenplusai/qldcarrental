@@ -119,7 +119,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <section className="mt-16">
               <div className="mb-8">
                 <h2 className="text-3xl font-black text-gray-900">Related Posts</h2>
-                <p className="mt-2 text-sm text-gray-500">Continue reading helpful car hire guides from QLD Car Hire.</p>
+                <p className="mt-2 text-sm text-gray-500">Continue reading helpful car hire guides from QLD Car Rental.</p>
               </div>
               <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
                 {relatedPosts.map((relatedPost) => (

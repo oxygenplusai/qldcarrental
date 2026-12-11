@@ -78,7 +78,7 @@ function getCloudflareEmailConfig() {
   const accountId = process.env.CLOUDFLARE_ACCOUNT_ID?.trim()
   const apiToken = process.env.CLOUDFLARE_EMAIL_API_TOKEN?.trim()
   const fromAddress = process.env.CLOUDFLARE_EMAIL_FROM_ADDRESS?.trim() || "info@qldcarhire.com.au"
-  const fromName = process.env.CLOUDFLARE_EMAIL_FROM_NAME?.trim() || "Queensland Car Hire"
+  const fromName = process.env.CLOUDFLARE_EMAIL_FROM_NAME?.trim() || "Queensland Car Rental"
   const replyTo = process.env.CLOUDFLARE_EMAIL_REPLY_TO?.trim() || fromAddress
 
   if (!accountId || !apiToken) {

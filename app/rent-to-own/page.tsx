@@ -21,7 +21,7 @@ import { buildPageJsonLd, serializePageJsonLd } from "@/lib/seo/page-json-ld"
 import { buildSocialMetadata } from "@/lib/seo/metadata"
 
 const RENT_TO_OWN_DESCRIPTION =
-  "Rent to own cars on the Gold Coast with Queensland Car Hire. Flexible weekly or monthly payments, no bank credit checks, all-inclusive pricing, and paths toward ownership."
+  "Rent to own cars on the Gold Coast with Queensland Car Rental. Flexible weekly or monthly payments, no bank credit checks, all-inclusive pricing, and paths toward ownership."
 
 export const metadata: Metadata = {
   title: "Rent to Own Cars Gold Coast & Brisbane",
@@ -190,7 +190,7 @@ export default function RentToOwnPage() {
       <section className="bg-gray-50 py-14 sm:py-16 lg:py-20">
         <div className="container mx-auto px-4">
           <div className="mx-auto mb-10 max-w-3xl text-center">
-            <span className="text-sm font-bold uppercase tracking-[0.22em] text-car-red">Why choose Queensland Car Hire?</span>
+            <span className="text-sm font-bold uppercase tracking-[0.22em] text-car-red">Why choose Queensland Car Rental?</span>
             <h2 className="mt-3 text-3xl font-black text-gray-950 sm:text-4xl">
               Flexible ownership without bank stress.
             </h2>
@@ -249,7 +249,7 @@ export default function RentToOwnPage() {
                   <tr>
                     <th className="px-5 py-4 font-black">Feature</th>
                     <th className="px-5 py-4 font-black">Traditional Bank Loan</th>
-                    <th className="px-5 py-4 font-black">Queensland Car Hire Rent to Own</th>
+                    <th className="px-5 py-4 font-black">Queensland Car Rental Rent to Own</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-gray-100 text-gray-700">

@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: RentalsCityPageProps): Promis
 
   if (locationCity.slug === "gold-coast") {
     return {
-      title: "Gold Coast Car Rental Fleet | Queensland Car Hire",
+      title: "Gold Coast Car Rental Fleet | Queensland Car Rental",
       description:
         "Hire cars, SUVs, luxury cars and scooters on the Gold Coast from $69/day. Free delivery to Surfers Paradise, Broadbeach, Southport, Burleigh and Coolangatta.",
     }
@@ -34,14 +34,14 @@ export async function generateMetadata({ params }: RentalsCityPageProps): Promis
 
   if (locationCity.slug === "brisbane") {
     return {
-      title: "Brisbane Car Rental Fleet | Queensland Car Hire",
+      title: "Brisbane Car Rental Fleet | Queensland Car Rental",
       description:
         "Hire cars, SUVs, luxury cars and e-scooters in Brisbane. Delivery or pickup in the CBD and inner suburbs, and Brisbane Airport meet & greet.",
     }
   }
 
   return {
-    title: `${locationCity.name} Car Rental Fleet | Queensland Car Hire`,
+    title: `${locationCity.name} Car Rental Fleet | Queensland Car Rental`,
     description: `Browse available rental vehicles in ${locationCity.name}, ${locationCity.state.name}.`,
   }
 }

@@ -8,8 +8,8 @@ interface JsonLdObject {
   [key: string]: JsonLdValue | undefined
 }
 
-const DEFAULT_BUSINESS_NAME = "Queensland Car Hire"
-const DEFAULT_ALTERNATE_NAME = "QLD Car Hire"
+const DEFAULT_BUSINESS_NAME = "Queensland Car Rental"
+const DEFAULT_ALTERNATE_NAME = "QLD Car Rental"
 const DEFAULT_PHONE = "+611800753227"
 const DEFAULT_EMAIL = "sales@qldcarhire.com.au"
 const DEFAULT_STREET_ADDRESS = "5 Wrights Place"
@@ -63,7 +63,7 @@ export function buildHomepageGraphJsonLd(options: { imageUrl?: string | null } =
   const siteUrl = absoluteUrl("/")
   const businessId = absoluteUrl("/#business")
   const websiteId = absoluteUrl("/#website")
-  const logoUrl = absoluteUrl(process.env.NEXT_PUBLIC_SITE_LOGO_PATH ?? "/logo.png")
+  const logoUrl = absoluteUrl(process.env.NEXT_PUBLIC_SITE_LOGO_PATH ?? "/logo.svg")
   const businessImageUrl = absoluteUrl(
     options.imageUrl ?? process.env.NEXT_PUBLIC_LOCAL_BUSINESS_IMAGE_PATH ?? DEFAULT_HERO_IMAGE
   )

@@ -23,7 +23,7 @@ const rootMetadata: Metadata = {
   applicationName: SITE_NAME,
   title: {
     default: DEFAULT_PAGE_TITLE,
-    template: '%s | QLD Car Hire',
+    template: '%s | QLD Car Rental',
   },
   description: DEFAULT_PAGE_DESCRIPTION,
   manifest: '/manifest.webmanifest',
@@ -59,7 +59,7 @@ const rootMetadata: Metadata = {
     statusBarStyle: 'black-translucent',
   },
   other: {
-    'msapplication-TileColor': '#b00008',
+    'msapplication-TileColor': '#0F4C81',
     'msapplication-TileImage': '/mstile-150x150.png',
   },
   openGraph: {
@@ -102,7 +102,7 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
-  themeColor: '#b00008',
+  themeColor: '#0F4C81',
 }
 
 export default function RootLayout({

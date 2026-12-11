@@ -512,7 +512,7 @@ export function buildCheckoutConfirmationEmail(
   const extras = quote.extras.length > 0 ? quote.extras : []
   const rentalRateLabel = formatRentalRateLabelFromSnapshot(quote, session)
   const rentalSubtotalCents = quote.rentalSubtotalCents ?? session.baseRentalSubtotalCents
-  const subject = `Queensland Car Hire confirmation ${session.confirmationNumber}`
+  const subject = `Queensland Car Rental confirmation ${session.confirmationNumber}`
   const html = buildHtmlEmail({
     session,
     customerName,
@@ -689,9 +689,9 @@ function buildHtmlEmail(data: EmailRenderData) {
         <td align="center">
           <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:680px;background:#ffffff;border:1px solid #f3d1d1;border-radius:10px;overflow:hidden;">
             <tr>
-              <td style="background:#b40005;padding:24px 28px;color:#ffffff;">
+              <td style="background:#0F4C81;padding:24px 28px;color:#ffffff;">
                 <div style="font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;">Payment confirmed</div>
-                <h1 style="margin:8px 0 0;font-size:26px;line-height:1.2;">Queensland Car Hire</h1>
+                <h1 style="margin:8px 0 0;font-size:26px;line-height:1.2;">Queensland Car Rental</h1>
                 <p style="margin:10px 0 0;font-size:15px;line-height:1.6;">Thanks ${escapeHtml(customerName)}. Your payment has been confirmed and your rental request is ready for handover review.</p>
               </td>
             </tr>
@@ -729,11 +729,11 @@ function buildHtmlEmail(data: EmailRenderData) {
                 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin-top:22px;">
                   <tr>
                     <td>
-                      <a href="${escapeAttribute(confirmationUrl)}" style="display:inline-block;background:#b40005;color:#ffffff;text-decoration:none;font-weight:700;border-radius:8px;padding:12px 18px;">View Confirmation</a>
+                      <a href="${escapeAttribute(confirmationUrl)}" style="display:inline-block;background:#0F4C81;color:#ffffff;text-decoration:none;font-weight:700;border-radius:8px;padding:12px 18px;">View Confirmation</a>
                     </td>
                   </tr>
                 </table>
-                <p style="margin:24px 0 0;color:#6b7280;font-size:12px;line-height:1.6;">Please keep this email for your records. Queensland Car Hire may contact you if any handover details need to be confirmed.</p>
+                <p style="margin:24px 0 0;color:#6b7280;font-size:12px;line-height:1.6;">Please keep this email for your records. Queensland Car Rental may contact you if any handover details need to be confirmed.</p>
               </td>
             </tr>
           </table>
@@ -760,7 +760,7 @@ function buildTextEmail(data: EmailRenderData) {
   const providerName = getPaymentProviderName(session.paymentProvider)
   const paymentReference = getPaymentReference(session)
   const lines = [
-    `Queensland Car Hire payment confirmed`,
+    `Queensland Car Rental payment confirmed`,
     ``,
     `Thanks ${customerName}. Your payment has been confirmed.`,
     ``,
@@ -848,7 +848,7 @@ function buildOwnerHtmlEmail(data: EmailRenderData) {
         <td align="center">
           <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:720px;background:#ffffff;border:1px solid #f3d1d1;border-radius:10px;overflow:hidden;">
             <tr>
-              <td style="background:#b40005;padding:24px 28px;color:#ffffff;">
+              <td style="background:#0F4C81;padding:24px 28px;color:#ffffff;">
                 <div style="font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;">New paid booking</div>
                 <h1 style="margin:8px 0 0;font-size:26px;line-height:1.2;">${escapeHtml(session.confirmationNumber)}</h1>
                 <p style="margin:10px 0 0;font-size:15px;line-height:1.6;">A customer payment has been confirmed by ${providerName}. Review the rental details below for handover follow-up.</p>
@@ -897,7 +897,7 @@ function buildOwnerHtmlEmail(data: EmailRenderData) {
                 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin-top:22px;">
                   <tr>
                     <td>
-                      <a href="${escapeAttribute(confirmationUrl)}" style="display:inline-block;background:#b40005;color:#ffffff;text-decoration:none;font-weight:700;border-radius:8px;padding:12px 18px;">Open Confirmation</a>
+                      <a href="${escapeAttribute(confirmationUrl)}" style="display:inline-block;background:#0F4C81;color:#ffffff;text-decoration:none;font-weight:700;border-radius:8px;padding:12px 18px;">Open Confirmation</a>
                     </td>
                   </tr>
                 </table>
@@ -994,7 +994,7 @@ function buildOwnerTextEmail(data: EmailRenderData) {
 function renderNotice(label: string, value: string) {
   return `<div style="margin-bottom:20px;border:1px solid #f3d1d1;background:#fff5f5;border-radius:9px;padding:16px 18px;">
     <div style="color:#6b7280;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;">${escapeHtml(label)}</div>
-    <div style="margin-top:4px;color:#b40005;font-size:22px;font-weight:800;">${escapeHtml(value)}</div>
+    <div style="margin-top:4px;color:#0F4C81;font-size:22px;font-weight:800;">${escapeHtml(value)}</div>
   </div>`
 }
 
@@ -1008,7 +1008,7 @@ function renderSection(title: string, rows: Array<[string, string]>) {
 function renderListSection(title: string, items: string[]) {
   return `<h2 style="margin:24px 0 10px;font-size:18px;line-height:1.3;color:#111827;">${escapeHtml(title)}</h2>
   <div style="border:1px solid #e5e7eb;border-radius:8px;padding:12px 14px;">
-    ${items.map((item) => `<div style="padding:5px 0;color:#374151;font-size:14px;"><span style="color:#b40005;font-weight:700;">&#10003;</span> ${escapeHtml(item)}</div>`).join("")}
+    ${items.map((item) => `<div style="padding:5px 0;color:#374151;font-size:14px;"><span style="color:#0F4C81;font-weight:700;">&#10003;</span> ${escapeHtml(item)}</div>`).join("")}
   </div>`
 }
 

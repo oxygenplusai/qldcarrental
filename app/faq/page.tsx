@@ -6,7 +6,7 @@ import { buildSocialMetadata } from "@/lib/seo/metadata"
 import { FAQ_CATEGORIES, FAQ_TOTAL } from "@/lib/faq"
 import { WhatsAppIcon } from "@/components/whatsapp-icon"
 
-const FAQ_PAGE_TITLE = "Car Hire FAQs: Prices, Bond, Insurance & More | QLD Car Hire"
+const FAQ_PAGE_TITLE = "Car Rental FAQs: Prices, Bond, Insurance & More | QLD Car Rental"
 const FAQ_PAGE_DESCRIPTION =
   "Answers to common car hire questions: what you need, prices from $69/day, bond, insurance, tolls, delivery, airport pickup, monthly hire and rent to own."
 
@@ -58,7 +58,7 @@ export default function FAQPage() {
       <Header className="sticky top-0 z-50" />
       <FAQPageClient />
 
-      <section className="relative overflow-hidden border-t border-white/15 bg-car-yellow py-14 text-white shadow-[0_-1px_0_rgba(61,5,6,0.12)] sm:py-16 lg:py-20">
+      <section className="relative overflow-hidden border-t border-white/15 bg-car-yellow py-14 text-white shadow-[0_-1px_0_rgba(7,37,64,0.12)] sm:py-16 lg:py-20">
         <div className="absolute -right-28 -top-28 h-96 w-96 rounded-full bg-white/10" />
         <div className="container relative z-10 mx-auto px-4 text-center">
           <h2 className="text-[28px] font-black uppercase tracking-[-0.02em] sm:text-[40px]">

@@ -4,9 +4,9 @@ import { Header } from "@/components/header"
 import { buildSocialMetadata } from "@/lib/seo/metadata"
 import { buildPageJsonLd, serializePageJsonLd } from "@/lib/seo/page-json-ld"
 
-const TERMS_PAGE_TITLE = "Queensland Car Hire - Rental Terms & Conditions"
+const TERMS_PAGE_TITLE = "Queensland Car Rental - Rental Terms & Conditions"
 const TERMS_PAGE_DESCRIPTION =
-  "Read the rental terms and conditions for Queensland Car Hire Pty Ltd, including vehicle condition, excess, fuel, tolls, fines, accidents, late returns, and payment authorisation."
+  "Read the rental terms and conditions for Queensland Car Rental Pty Ltd, including vehicle condition, excess, fuel, tolls, fines, accidents, late returns, and payment authorisation."
 
 export const metadata: Metadata = {
   title: "Rental Terms & Conditions",
@@ -63,7 +63,7 @@ const termsSections = [
     content: (
       <>
         The vehicle must not be taken outside the approved operating or metropolitan area without prior approval from
-        Queensland Car Hire. Unauthorised trips may incur a <strong>$50 administration fee</strong> and may affect
+        Queensland Car Rental. Unauthorised trips may incur a <strong>$50 administration fee</strong> and may affect
         applicable coverage.
       </>
     ),
@@ -72,7 +72,7 @@ const termsSections = [
     title: "Tolls",
     content: (
       <>
-        Queensland Car Hire vehicles are not automatically registered for road toll payments. If using toll roads, the
+        Queensland Car Rental vehicles are not automatically registered for road toll payments. If using toll roads, the
         hirer is responsible for arranging payment through an appropriate toll pass or by registering the rental vehicle
         with their own compatible toll account/eTag. The vehicle must be removed from the hirer&apos;s toll account when
         the rental ends. Unpaid tolls and associated administration charges remain the responsibility of the hirer.
@@ -85,7 +85,7 @@ const termsSections = [
       <>
         The hirer is responsible for all traffic infringements, parking fines, toll violations and other penalties
         incurred during the rental period. An additional <strong>$50 administration fee</strong> may be charged for
-        processing fines or infringements received by Queensland Car Hire.
+        processing fines or infringements received by Queensland Car Rental.
       </>
     ),
   },
@@ -93,7 +93,7 @@ const termsSections = [
     title: "Smoking, Pets & Cleaning",
     content: (
       <>
-        Smoking and pets are not permitted in the vehicle unless expressly authorised by Queensland Car Hire. The vehicle
+        Smoking and pets are not permitted in the vehicle unless expressly authorised by Queensland Car Rental. The vehicle
         must be returned in a reasonably clean condition. A <strong>$250 cleaning fee</strong> may apply where additional
         cleaning is required as a result of smoking, pets or excessive soiling.
       </>
@@ -103,7 +103,7 @@ const termsSections = [
     title: "Accidents & Damage",
     content: (
       <>
-        Any accident, damage, theft or incident involving the vehicle must be reported to Queensland Car Hire as soon as
+        Any accident, damage, theft or incident involving the vehicle must be reported to Queensland Car Rental as soon as
         reasonably possible. The hirer must provide accurate details of the incident and cooperate with any insurance or
         recovery process. Where the cost of damage is below the applicable excess or is not accepted as an insurance
         claim, the hirer may be responsible for the actual repair costs.
@@ -157,7 +157,7 @@ export default function TermsAndConditionsPage() {
               </h1>
               <p className="mt-5 max-w-3xl text-base leading-7 text-gray-600 sm:text-lg">
                 By proceeding with this booking, you acknowledge that you have read, understood and agree to the
-                following Rental Terms & Conditions of Queensland Car Hire Pty Ltd.
+                following Rental Terms & Conditions of Queensland Car Rental Pty Ltd.
               </p>
             </div>
           </div>
@@ -191,7 +191,7 @@ export default function TermsAndConditionsPage() {
                 <p className="text-xs font-bold uppercase tracking-wider text-car-yellow">Payment Authorisation</p>
                 <h2 className="mt-2 text-xl font-black text-gray-950">Booking charges</h2>
                 <p className="mt-4 text-sm leading-7 text-gray-600">
-                  By completing your booking, you authorise Queensland Car Hire to charge the payment method supplied for
+                  By completing your booking, you authorise Queensland Car Rental to charge the payment method supplied for
                   the agreed rental charges and, where applicable and permitted under the rental agreement, additional
                   charges including excess, vehicle damage, cleaning fees, late-return charges, tolls, infringements,
                   administration fees, fuel and other amounts properly payable under the rental agreement.

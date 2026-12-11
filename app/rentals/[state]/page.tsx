@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: RentalsStatePageProps): Promi
 
   const title =
     locationState.slug === "queensland"
-      ? "Queensland Car Rental Fleet | Queensland Car Hire"
-      : `${locationState.name} Car Rental Fleet | Queensland Car Hire`
+      ? "Queensland Car Rental Fleet | Queensland Car Rental"
+      : `${locationState.name} Car Rental Fleet | Queensland Car Rental`
   const description =
     locationState.slug === "queensland"
       ? "Browse 70+ hire vehicles across the Gold Coast and Brisbane: hatchbacks, SUVs, 7-seaters, luxury cars and scooters. From $69/day."

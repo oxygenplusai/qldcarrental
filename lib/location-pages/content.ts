@@ -1,7 +1,7 @@
 export const goldCoastContent = {
   heroIntro: [
     "The Gold Coast stretches 57 kilometres from Coolangatta in the south to Ormeau in the north. The G:Link tram covers about 13 of those kilometres. If you want to actually explore the coast - the theme parks, the hinterland, the beaches that don't appear in tourist brochures - you need a car.",
-    "QLD Car Hire is a local Gold Coast operator. We're not a broker. When you book with us, you deal directly with the people who own and maintain the fleet. Our vehicles are collected from Arundel, which puts you on the road in under 10 minutes with zero airport surcharges.",
+    "QLD Car Rental is a local Gold Coast operator. We're not a broker. When you book with us, you deal directly with the people who own and maintain the fleet. Our vehicles are collected from Arundel, which puts you on the road in under 10 minutes with zero airport surcharges.",
   ],
   whyHire: [
     {
@@ -80,7 +80,7 @@ export const goldCoastContent = {
     {
       question: "Do I need to go to the airport to pick up my hire car?",
       answer:
-        "No. QLD Car Hire operates from Arundel, not from inside the airport terminal. You pick up directly from our depot at 5 Wrights Place. This avoids airport surcharges that on-airport rental companies add to every booking. We also offer hotel delivery if you'd prefer the car brought to you.",
+        "No. QLD Car Rental operates from Arundel, not from inside the airport terminal. You pick up directly from our depot at 5 Wrights Place. This avoids airport surcharges that on-airport rental companies add to every booking. We also offer hotel delivery if you'd prefer the car brought to you.",
     },
     {
       question: "Can I drive my hire car to Byron Bay?",
@@ -602,7 +602,7 @@ export const coolangattaContent = {
     {
       question: "Can I drive across the Queensland-New South Wales border?",
       answer:
-        "Yes. All QLD Car Hire vehicles are permitted for cross-border driving into NSW. The border crossing at Coolangatta/Tweed Heads requires no stop or documentation - just drive across.",
+        "Yes. All QLD Car Rental vehicles are permitted for cross-border driving into NSW. The border crossing at Coolangatta/Tweed Heads requires no stop or documentation - just drive across.",
     },
     {
       question: "How far is Byron Bay from Coolangatta?",

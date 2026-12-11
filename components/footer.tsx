@@ -80,7 +80,7 @@ export function Footer() {
           <div className="col-span-2 md:col-span-4 lg:col-span-1">
             <SiteLogo className="mb-4" imageClassName="h-[3.25rem] sm:h-16" />
             <p className="text-white/75 text-sm leading-relaxed mb-6 max-w-sm">
-              Queensland Car Hire is your premier local choice for vehicle rentals on the Gold Coast.
+              Queensland Car Rental is your premier local choice for vehicle rentals on the Gold Coast.
               From exotic supercars to reliable family SUVs, we provide a personalized, high-end
               experience without the airport hassle.
             </p>
@@ -196,7 +196,7 @@ export function Footer() {
         <div className="container mx-auto px-4 py-5">
           <div className="flex flex-col items-center justify-between gap-4 text-center text-sm text-white/75 sm:flex-row sm:text-left">
             <div>
-              <p>&copy; 2026 Queensland Car Hire. All rights reserved.</p>
+              <p>&copy; 2026 Queensland Car Rental. All rights reserved.</p>
               <p className="mt-1 text-xs text-white/60">
                 Designed and Developed by{" "}
                 <a
